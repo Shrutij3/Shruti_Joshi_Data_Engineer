@@ -1,0 +1,6765 @@
+{
+  "recipes": [
+    {
+      "created_at": "2025-11-21T14:34:29.914574",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Paneer Butter Masala.",
+      "servings": 5,
+      "recipe_id": "r_001",
+      "created_by": "u_001",
+      "cook_time": 32,
+      "prep_time": 16,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "medium",
+      "title": "Paneer Butter Masala"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.016968",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Chicken Curry.",
+      "servings": 4,
+      "recipe_id": "r_002",
+      "created_by": "u_001",
+      "cook_time": 22,
+      "prep_time": 16,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "easy",
+      "title": "Chicken Curry"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.100350",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Vegan Pasta.",
+      "servings": 5,
+      "recipe_id": "r_003",
+      "created_by": "u_001",
+      "cook_time": 24,
+      "prep_time": 19,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Vegan Pasta"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.180912",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Mushroom Soup.",
+      "servings": 3,
+      "recipe_id": "r_004",
+      "created_by": "u_001",
+      "cook_time": 33,
+      "prep_time": 9,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "easy",
+      "title": "Mushroom Soup"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.258027",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Chocolate Cake.",
+      "servings": 1,
+      "recipe_id": "r_005",
+      "created_by": "u_001",
+      "cook_time": 19,
+      "prep_time": 8,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "easy",
+      "title": "Chocolate Cake"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.337744",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Vada Pav.",
+      "servings": 6,
+      "recipe_id": "r_006",
+      "created_by": "u_001",
+      "cook_time": 33,
+      "prep_time": 5,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Vada Pav"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.417132",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Egg Fried Rice.",
+      "servings": 2,
+      "recipe_id": "r_007",
+      "created_by": "u_001",
+      "cook_time": 38,
+      "prep_time": 6,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "medium",
+      "title": "Egg Fried Rice"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.482335",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Grilled Sandwich.",
+      "servings": 1,
+      "recipe_id": "r_008",
+      "created_by": "u_001",
+      "cook_time": 38,
+      "prep_time": 30,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Grilled Sandwich"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.579467",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Aloo Paratha.",
+      "servings": 1,
+      "recipe_id": "r_009",
+      "created_by": "u_001",
+      "cook_time": 27,
+      "prep_time": 25,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Aloo Paratha"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.637053",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Tomato Soup.",
+      "servings": 2,
+      "recipe_id": "r_010",
+      "created_by": "u_001",
+      "cook_time": 33,
+      "prep_time": 5,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Tomato Soup"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.692042",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Chole Bhature.",
+      "servings": 1,
+      "recipe_id": "r_011",
+      "created_by": "u_001",
+      "cook_time": 33,
+      "prep_time": 11,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "medium",
+      "title": "Chole Bhature"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.767917",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Idli Sambar.",
+      "servings": 6,
+      "recipe_id": "r_012",
+      "created_by": "u_001",
+      "cook_time": 35,
+      "prep_time": 15,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Idli Sambar"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.845503",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Dosa.",
+      "servings": 3,
+      "recipe_id": "r_013",
+      "created_by": "u_001",
+      "cook_time": 38,
+      "prep_time": 10,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "easy",
+      "title": "Dosa"
+    },
+    {
+      "created_at": "2025-11-21T14:34:30.993625",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Veg Pizza.",
+      "servings": 4,
+      "recipe_id": "r_014",
+      "created_by": "u_001",
+      "cook_time": 10,
+      "prep_time": 12,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "easy",
+      "title": "Veg Pizza"
+    },
+    {
+      "created_at": "2025-11-21T14:34:31.048886",
+      "steps": [
+        "Perform step 1",
+        "Perform step 2",
+        "Perform step 3",
+        "Perform step 4"
+      ],
+      "description": "Synthetic recipe for Fruit Salad.",
+      "servings": 2,
+      "recipe_id": "r_015",
+      "created_by": "u_001",
+      "cook_time": 5,
+      "prep_time": 27,
+      "ingredients": [
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 0"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 1"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 2"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 3"
+        },
+        {
+          "quantity": "1 unit",
+          "name": "Ingredient 4"
+        }
+      ],
+      "difficulty": "hard",
+      "title": "Fruit Salad"
+    },
+    {
+      "created_at": "2025-11-21T14:34:28.984205",
+      "steps": [
+        "Take a large bowl and add 1 cup basmati rice.",
+        "Wash the rice 3-4 times until water is clear.",
+        "Add fresh water and soak the rice for 20 minutes.",
+        "Take a cooking pot and add 4 cups water.",
+        "Add salt, oil, bay leaf, cloves, cardamom, and cinnamon.",
+        "Turn stove to high and bring the water to a boil.",
+        "Drain soaked rice and add it into the boiling pot.",
+        "Cook until the rice is 70% done (rice should be soft on outside but firm inside).",
+        "Turn off heat.",
+        "Drain the water and keep the rice aside in the pot.",
+        "Take a deep pan or kadai.",
+        "Add 2 tbsp oil and 1 tbsp ghee. Turn stove to medium heat.",
+        "Add sliced onion. Cook for 5 minutes until light brown.",
+        "Add 1 tbsp ginger-garlic paste. Cook for 1 minute.",
+        "Add chopped tomato. Cook for 3 minutes until soft.",
+        "Add spice powders: 1/4 tsp turmeric, 1/2 tsp red chili, 1 tsp coriander, 1/2 tsp garam masala, 1 tsp biryani masala.",
+        "Mix for 30 seconds.",
+        "Add vegetables (carrot, peas, beans, cauliflower, potato) into the pan.",
+        "Add yogurt and 1 tsp salt.",
+        "Add 1/4 cup water.",
+        "Cover the pan with a lid. Cook on medium heat for 10 minutes until vegetables are soft.",
+        "Take a large biryani pot.",
+        "Add half of the vegetable gravy into the pot.",
+        "Add half of the cooked rice over the vegetables.",
+        "Sprinkle mint and coriander.",
+        "Add the remaining vegetable gravy.",
+        "Add the remaining rice.",
+        "Pour warm milk with saffron on top (optional).",
+        "Close the biryani pot with a tight lid.",
+        "Place the pot on the stove and set heat to low.",
+        "Cook for 15 minutes (Dum cooking).",
+        "Turn off heat and rest for 5 minutes.",
+        "Open the lid.",
+        "Mix the biryani gently.",
+        "Serve hot."
+      ],
+      "description": "Aromatic vegetable biryani made with layered basmati rice, spices, and vegetable gravy cooked on dum.",
+      "servings": 4,
+      "recipe_id": "r_seed_veg_biryani",
+      "tags": [
+        "indian",
+        "vegetarian",
+        "biryani",
+        "rice",
+        "main-course"
+      ],
+      "created_by": "u_seed_chef",
+      "cook_time": 45,
+      "prep_time": 20,
+      "ingredients": [
+        {
+          "quantity": "1 cup (200 g)",
+          "name": "Basmati rice"
+        },
+        {
+          "quantity": "4 cups",
+          "name": "Water"
+        },
+        {
+          "quantity": "1/2 teaspoon",
+          "name": "Salt"
+        },
+        {
+          "quantity": "1 teaspoon",
+          "name": "Oil"
+        },
+        {
+          "quantity": "1",
+          "name": "Bay leaf"
+        },
+        {
+          "quantity": "3",
+          "name": "Cloves"
+        },
+        {
+          "quantity": "2",
+          "name": "Green cardamom"
+        },
+        {
+          "quantity": "1 small stick (2 cm)",
+          "name": "Cinnamon"
+        },
+        {
+          "quantity": "1/2 cup",
+          "name": "Carrot"
+        },
+        {
+          "quantity": "1/4 cup",
+          "name": "Peas"
+        },
+        {
+          "quantity": "1/2 cup",
+          "name": "Beans"
+        },
+        {
+          "quantity": "1/2 cup",
+          "name": "Cauliflower"
+        },
+        {
+          "quantity": "1/2 cup",
+          "name": "Potato"
+        },
+        {
+          "quantity": "2 tablespoons",
+          "name": "Oil (gravy)"
+        },
+        {
+          "quantity": "1 tablespoon",
+          "name": "Ghee"
+        },
+        {
+          "quantity": "1 medium",
+          "name": "Onion (sliced)"
+        },
+        {
+          "quantity": "1 medium",
+          "name": "Tomato (chopped)"
+        },
+        {
+          "quantity": "1 tablespoon",
+          "name": "Ginger-garlic paste"
+        },
+        {
+          "quantity": "1/4 cup",
+          "name": "Curd / Yogurt"
+        },
+        {
+          "quantity": "1/4 teaspoon",
+          "name": "Turmeric powder"
+        },
+        {
+          "quantity": "1/2 teaspoon",
+          "name": "Red chili powder"
+        },
+        {
+          "quantity": "1 teaspoon",
+          "name": "Coriander powder"
+        },
+        {
+          "quantity": "1/2 teaspoon",
+          "name": "Garam masala"
+        },
+        {
+          "quantity": "1 teaspoon",
+          "name": "Biryani masala"
+        },
+        {
+          "quantity": "1 teaspoon",
+          "name": "Salt (gravy)"
+        },
+        {
+          "quantity": "2 tablespoons",
+          "name": "Mint leaves"
+        },
+        {
+          "quantity": "2 tablespoons",
+          "name": "Coriander leaves"
+        },
+        {
+          "quantity": "2 tablespoons",
+          "name": "Warm milk"
+        },
+        {
+          "quantity": "3-4 strands (optional)",
+          "name": "Saffron"
+        }
+      ],
+      "difficulty": "medium",
+      "title": "Vegetable Biryani"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya@example.com",
+      "user_id": "u_001",
+      "name": "Maya Singh"
+    },
+    {
+      "email": "rohan@example.com",
+      "user_id": "u_002",
+      "name": "Rohan Patel"
+    },
+    {
+      "email": "shruti@example.com",
+      "user_id": "u_seed_chef",
+      "name": "Shruti Joshi"
+    }
+  ],
+  "interactions": [
+    {
+      "timestamp": "2025-11-21T14:34:55.979016",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_10012"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.950320",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_100159"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.199671",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_10175"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.636394",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_002",
+      "interaction_id": "x_102280"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.734980",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_104260"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.212955",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_105188"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.060240",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_105876"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.597538",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_106054"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.317164",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_106704"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.241711",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_107588"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.392829",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_108103"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.854768",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_108642"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.455925",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_109943"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.228988",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_110953"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.093093",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_110961"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.460299",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_113323"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.472279",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_114883"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.646749",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_11545"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.527439",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_115846"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.411537",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_11590"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.832540",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_116208"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.536997",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_116311"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.876002",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_119840"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.307496",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_120134"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.375438",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_1202"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.879605",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_120801"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.565292",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_121573"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.122151",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_123068"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.279011",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_127357"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.765558",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_127385"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.265525",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_128486"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.479404",
+      "type": "cook_attempt",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_129263"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.098967",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_130269"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.879259",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_130896"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.523882",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_13300"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.713619",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_133022"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.521420",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_134475"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.341819",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_135412"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.692638",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_137574"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.589037",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_138335"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.519556",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_138938"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.557622",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_14113"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.523083",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_142392"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.156926",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_143061"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.240498",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_143064"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.373521",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_14418"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.606117",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_145758"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.252887",
+      "type": "cook_attempt",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_147345"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.688809",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_147369"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.934996",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_147796"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.840883",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_147829"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.437543",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_149619"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.526834",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_157352"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.360253",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_158492"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.842532",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_159716"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.327300",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_161894"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.975169",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_161906"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.058739",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_162328"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.487327",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_163727"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.672278",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_164468"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.217182",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_164859"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.491635",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_165045"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.608342",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_165619"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.090169",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_16723"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.928034",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_168503"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.568136",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_16856"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.150112",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_168817"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.660277",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_168857"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.712225",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_168942"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.721202",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_169607"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.261205",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_17004"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.059408",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_170686"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.448273",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_171798"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.559434",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_174336"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.253063",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_174984"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.696983",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_175203"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.134461",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_17583"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.682783",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_176034"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.089188",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_176422"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.002878",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_177497"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.777451",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_178005"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.004692",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_179320"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.480786",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_179437"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.401807",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_179495"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.161506",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_18014"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.735287",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_181965"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.845624",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_002",
+      "interaction_id": "x_183264"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.372753",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_185733"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.845706",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_186240"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.413956",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_186298"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.528148",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_187055"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.371852",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_187237"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.635720",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_187388"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.423089",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_187571"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.444685",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_188564"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.811776",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_189129"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.300876",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_002",
+      "interaction_id": "x_190433"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.682351",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_191173"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.767982",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_191598"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.822615",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_193544"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.522238",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_193701"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.674370",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_194375"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.615412",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_195941"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.321290",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_197796"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.162330",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_197921"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.878832",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_199949"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.396829",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_201796"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.715260",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_20297"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.518902",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_203016"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.697950",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_206856"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.948126",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_207277"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.319376",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_207509"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.578585",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_207850"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.997201",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_210341"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.219573",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_21160"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.517308",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_211875"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.138473",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_212341"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.278118",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_215684"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.278987",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_21905"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.755776",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_219806"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.046935",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_220647"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.871648",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_221580"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.889852",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_224313"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.409226",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_225437"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.801951",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_226333"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.397822",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_226712"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.683858",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_228354"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.959564",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_228644"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.805405",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_230320"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.973101",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_232102"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.160492",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_232540"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.755867",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_233348"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.968328",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_233736"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.686054",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_234686"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.611360",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_235446"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.478662",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_235462"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.290023",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_236166"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.089376",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_237649"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.294390",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_238766"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.933551",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_239034"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.724545",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_239373"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.003270",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_239928"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.853921",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_240866"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.801145",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_241278"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.685428",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_243183"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.985702",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_243826"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.081812",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_245345"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.607574",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_246528"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.386652",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_247358"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.856568",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_249206"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.925369",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_24976"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.726857",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_250139"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.700080",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_250954"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.814146",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_251508"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:28.084677",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_25532"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.923660",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_255339"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.478700",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_258089"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.642052",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_258185"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.172652",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_26142"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.593130",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_261720"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.886547",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_263303"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.934244",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_263491"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.111363",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_265154"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.862311",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_268845"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.821880",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_269046"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.852664",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_270486"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.843345",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_273160"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.054646",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_273253"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.937953",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_27386"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.099384",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_275559"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.838360",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_27559"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.731228",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_276693"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.193466",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_278483"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.814777",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_279199"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.197943",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_279339"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.649295",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_280812"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.222206",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_283350"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.177863",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_283633"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.764473",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_284853"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.641209",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_285506"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.044981",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_286258"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.018028",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_286870"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.124567",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_288523"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.573663",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_288936"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.958548",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_290560"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.275139",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_293218"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.609491",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_29552"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.952816",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_002",
+      "interaction_id": "x_299400"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.078756",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_299889"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.050503",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_302133"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.407871",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_30247"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.764029",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_30273"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.879605",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_305960"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.364500",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_307500"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.969850",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_307526"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.978440",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_310831"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.969768",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_310955"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.645139",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_312298"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.741844",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_314883"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.166145",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_314954"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.009775",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_317755"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.244667",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_318251"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.924933",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_319906"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.755382",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_32151"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.833299",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_321922"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.964636",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_322319"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.795540",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_322637"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.518159",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_322764"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.687906",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_322794"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.081736",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_323188"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.282235",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_323541"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.396485",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_324199"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.002686",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_324701"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.400438",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_325268"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.997370",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_326408"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.418313",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_326448"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.199016",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_328067"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.437368",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_328947"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.655102",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_329730"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.815008",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_33013"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.079118",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_334527"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.597487",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_334798"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.252489",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_335144"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.869947",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_337602"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.043643",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_338295"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.195468",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_341114"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.395716",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_341366"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.093425",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_341763"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.924789",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_342834"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.805093",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_343365"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.206359",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_344422"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.795577",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_34465"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.537235",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_345608"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.350076",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_346140"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.459020",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_346412"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.920462",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_347657"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.934665",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_348106"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.610137",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_349528"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.134241",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_35016"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.764195",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_350358"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.792943",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_350857"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.786490",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_352108"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.132781",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_355273"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.847498",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_355764"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.973238",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_358771"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.293042",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_359001"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.739021",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_36072"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.607334",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_360998"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.278875",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_361501"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.363778",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_361506"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.026957",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_362068"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.136489",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_3629"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.327115",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_366255"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.109681",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_36715"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.573625",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_369342"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.686979",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_369421"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.806706",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_369515"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.463175",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_370102"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.769091",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_370466"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.649742",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_372149"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.396841",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_373947"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.297025",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_374056"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.164705",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_375125"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.934502",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_377918"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.874635",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_379136"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.364908",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_380114"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.944166",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_002",
+      "interaction_id": "x_380440"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.653958",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_388245"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.116113",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_389774"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.718834",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_390410"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:28.027569",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_391253"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.850991",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_391774"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.344093",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_39264"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.442959",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_392677"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.490643",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_394106"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.713572",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_394781"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.809592",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_394936"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.257144",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_395352"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.845232",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_396118"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.808327",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_397627"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.812747",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_397704"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.002713",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_397998"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.181084",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_400340"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.727120",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_400463"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.807402",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_401251"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.884980",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_402316"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.512134",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_404197"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.014396",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_405238"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.414511",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_408049"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.734449",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_410619"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.875922",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_415545"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.117786",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_417791"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.559257",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_418688"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.760524",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_419226"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.291600",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_419385"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.013492",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_420682"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.325472",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_423787"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.484666",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_425066"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.562310",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_426054"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.842678",
+      "type": "cook_attempt",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_428389"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.327747",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_428494"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.220179",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_428632"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.209424",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_428973"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.412090",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_430432"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.560292",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_431371"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.061779",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_431404"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.549411",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_43409"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.131950",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_436662"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.399656",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_436954"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.643864",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_439628"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.958908",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_440871"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.418264",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_440955"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.445358",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_441408"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.320658",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_442691"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.677854",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_443320"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.644017",
+      "type": "cook_attempt",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_443752"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.178131",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_444506"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.101414",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_445175"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.374808",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_44941"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.215325",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_45360"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.228017",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_455480"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.441003",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_45608"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.552958",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_456460"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.139320",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_457001"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.041713",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_457374"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.078980",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_460160"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.167766",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_002",
+      "interaction_id": "x_461272"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.638406",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_463395"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.233023",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_467723"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.520192",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_469087"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.455869",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_469313"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.640450",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_472194"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.437309",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_474168"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.529253",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_476334"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.925313",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_476891"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.724518",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_478665"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.052215",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_479079"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.001566",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_480125"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.917230",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_480524"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.821448",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_481041"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.513131",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_481503"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.667390",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_482988"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.138035",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_483427"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.494371",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_484875"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.953551",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_486937"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.705259",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_489356"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.977009",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_491186"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.438914",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_494486"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.495340",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_498167"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.002055",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_498631"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.689252",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_500051"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.522862",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_500479"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.634283",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_501358"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.853773",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_501661"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.043095",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_503127"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.470447",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_503594"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.891264",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_505211"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.746969",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_507126"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.861868",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_507827"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.456102",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_51115"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.155890",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_511823"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.889822",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_511907"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.356678",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_513202"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.404277",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_513685"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.921338",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_515717"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.016749",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_518327"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.568414",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_518978"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.362420",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_51932"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.491495",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_520170"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.473474",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_520391"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.437428",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_520475"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.324674",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_521009"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.709329",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_527102"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.240794",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_528419"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.057091",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_529589"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.324468",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_529975"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.124129",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_53005"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.990336",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_531013"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.603126",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_531730"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.719493",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_531876"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.278261",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_532335"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.332803",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_535507"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.952634",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_536135"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.204600",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_537600"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.120695",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_538333"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.641847",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_539953"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.838037",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_54075"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.216196",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_541856"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.974500",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_544054"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.843939",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_544292"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.453185",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_545294"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.417073",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_54753"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.008894",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_550990"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.640734",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_551570"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.809291",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_552323"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.447248",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_55607"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.653228",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_562391"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.476431",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_563351"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.152480",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_564494"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.049200",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_564610"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.792130",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_565089"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.092669",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_566576"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.643450",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_56704"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.810221",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_567055"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.013808",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_568116"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.444407",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_568745"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.233347",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_569452"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.687462",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_570406"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.390471",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_574400"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.007199",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_57493"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.014588",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_575600"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.760038",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_579370"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.121421",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_584595"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.757631",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_585173"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.063697",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_585314"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.324077",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_588002"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.722546",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_588017"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.797912",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_588867"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.864109",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_591988"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.157164",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_591989"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.407821",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_592317"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.811965",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_594182"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.497248",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_594513"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.211029",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_596183"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.204660",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_597379"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.241437",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_599059"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.767038",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_59948"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.437667",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_599525"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.633180",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_602677"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.361589",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_604314"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.997666",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_607389"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.482187",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_609150"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.241542",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_609243"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.135034",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_609850"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.293750",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_610370"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.205811",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_611304"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.891008",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_611412"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.167742",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_613548"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.649132",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_616540"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.193336",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_618756"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.118352",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_620188"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.916964",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_621216"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.610621",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_623254"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.259101",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_624364"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.839596",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_625456"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.293010",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_626063"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.920116",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_626421"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.890029",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_629213"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.742633",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_629699"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.514877",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_632519"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.695429",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_633479"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.936151",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_635106"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.840155",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_635672"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.564409",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_63745"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.455792",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_637792"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.052678",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_639273"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.017663",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_639436"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.057935",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_64156"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.669478",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_643187"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.879360",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_644306"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.578774",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_6444"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.612927",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_644919"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.360135",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_646120"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.044005",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_650072"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.410572",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_654187"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.813241",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_654243"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.733199",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_654653"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.410661",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_657407"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.827613",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_659214"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.902710",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_660975"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.439981",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_663024"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.687937",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_663045"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.257844",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_663310"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.059224",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_663781"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.283205",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_665428"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.592081",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_665952"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.157812",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_666956"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.801869",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_667097"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.452565",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_667285"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.573938",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_667817"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.962015",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_669310"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.603417",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_670118"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.336488",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_672845"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.106800",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_675818"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.498675",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_676362"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.168921",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_67659"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.336282",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_678965"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.297137",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_679141"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.522856",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_683338"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.279537",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_684049"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.164804",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_686405"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.889441",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_688477"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.046664",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_690882"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.405330",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_691720"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.336144",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_692009"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.088872",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_692290"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.248292",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_692688"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.362703",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_694272"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.768997",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_69583"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.783248",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_697487"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.019407",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_697734"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.237297",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_697874"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.164720",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_698329"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.912166",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_700244"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.252507",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_703240"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.359197",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_703860"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.241958",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_705907"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.203159",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_706107"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.306744",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_002",
+      "interaction_id": "x_707275"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.237650",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_707467"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.928212",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_709590"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.930388",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_715197"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.748705",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_715440"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.472159",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_716198"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.369485",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_718368"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.346285",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_002",
+      "interaction_id": "x_721706"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.387491",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_722971"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.607794",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_723843"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.243660",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_724472"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.358800",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_724793"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.621583",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_725642"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.172837",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_725780"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.356755",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_001",
+      "interaction_id": "x_727390"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.601390",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_727402"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.568849",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_727607"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.609865",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_728687"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.597281",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_730715"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.190329",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_730957"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.280236",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_731436"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.756596",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_732318"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.677808",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_734265"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.958993",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_735289"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.938109",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_735370"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.499822",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_737446"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.656337",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_738279"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.771801",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_739137"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.502550",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_739638"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.133677",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_740543"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.043867",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_741048"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.747752",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_74591"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.859054",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_747957"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.245184",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_748950"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.037380",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_749039"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.884243",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_749627"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.414226",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_74967"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.313639",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_750287"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.607398",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_753784"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.805402",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_755858"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.802830",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_755985"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.092435",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_758698"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.116968",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_763596"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.234065",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_763995"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.594855",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_765109"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.984355",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_76525"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.378014",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_768076"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.931661",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_76847"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:55.557640",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_772227"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.041557",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_773309"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.890205",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_77377"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.083600",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_776353"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.485021",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_776627"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.717881",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_776989"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.232801",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_777007"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.094656",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_777195"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.803089",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_777564"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.278274",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_777577"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.641640",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_778275"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.569759",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_779849"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.512813",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_780258"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.805267",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_78099"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.471453",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_782905"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.890152",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_784415"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.479719",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_784528"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.399028",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_785567"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.772568",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_78592"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.011499",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_78618"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.723395",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_786831"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.646642",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_787287"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.855036",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_787312"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.846226",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_787501"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.355315",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_788878"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:18.599038",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_002",
+      "interaction_id": "x_789435"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.523004",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_793232"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.291793",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_79407"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.582010",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_795555"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.206408",
+      "type": "view",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_796475"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.973109",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_797203"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.404240",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_797719"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.396998",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_799958"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.658476",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_801793"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.607574",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_802039"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:28.169803",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_803313"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.769607",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_80453"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.914702",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_001",
+      "interaction_id": "x_806125"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.368839",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_813241"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.043181",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_81629"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.889213",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_81660"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.264642",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_817214"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.974297",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_818694"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.285598",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_821995"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.029046",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_822376"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.442816",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_824240"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.133196",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_824767"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.722003",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_82609"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.356695",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_826727"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.373143",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_827604"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.976963",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_831318"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.494333",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_831370"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.680641",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_831799"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.446692",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_831984"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.127091",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_834585"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.334517",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_835387"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:52.580031",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_835783"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.972855",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_837018"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.277524",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_837194"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.691114",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_83750"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.738743",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_839837"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.049665",
+      "type": "like",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_002",
+      "interaction_id": "x_841648"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.848077",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_841761"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:45.420243",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_842385"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.878491",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_842940"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.888501",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_843487"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.118461",
+      "type": "view",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_847908"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.178060",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_848529"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.353895",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_84857"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.656261",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_849495"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.207342",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_850908"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:21.678761",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_852966"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.531416",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_853878"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.764927",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_855423"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.678856",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_857094"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.042300",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_859592"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:47.889121",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_861547"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.698747",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_863239"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.524620",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_863828"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.522347",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_865396"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.768771",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_865784"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.312768",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_867595"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.309062",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_868450"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.176866",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_869077"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:03.849380",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_870667"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:24.203494",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_871184"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.240186",
+      "type": "cook_attempt",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_001",
+      "interaction_id": "x_871528"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.278278",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_001",
+      "interaction_id": "x_872987"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.998468",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_873136"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.288467",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_002",
+      "interaction_id": "x_874730"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.928899",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_875831"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.234927",
+      "type": "view",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_875981"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.588517",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_875987"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.338213",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_87750"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.250619",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_878125"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.557649",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_881126"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.796777",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_882520"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.323636",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_883207"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:00.936678",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_885385"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.574473",
+      "type": "view",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_887703"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.995528",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_887804"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.198541",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_888777"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:20.334287",
+      "type": "cook_attempt",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_892016"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:50.566276",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_896637"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.366999",
+      "type": "like",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_89677"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.376687",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_897045"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:43.293020",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_897738"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.203107",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_897931"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:01.180757",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_899130"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.079100",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_900260"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.356814",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_902879"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.003967",
+      "type": "like",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_904241"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:10.943935",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_904682"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.760794",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_907382"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:22.751252",
+      "type": "view",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_907443"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.481595",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_909172"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.157246",
+      "type": "view",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_909598"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.460495",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_910893"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.123355",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_911290"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.564160",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_913051"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:17.163670",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_913221"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:14.092634",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_913974"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:34.594428",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_914277"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.920699",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_915796"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.149155",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_001",
+      "interaction_id": "x_916058"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.446446",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_917210"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:36.756986",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_92052"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:06.012843",
+      "type": "view",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_923440"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.482997",
+      "type": "cook_attempt",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_923499"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.024870",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_923869"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:32.571104",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_924902"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.304034",
+      "type": "view",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_925884"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.207704",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_926744"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.756905",
+      "type": "cook_attempt",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_928255"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.068354",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_929615"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.659902",
+      "type": "like",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_930610"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.094948",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_930937"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:53.147941",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_932214"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.950398",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_93328"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:41.454527",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_933643"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.474588",
+      "type": "like",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_934195"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:27.612200",
+      "type": "cook_attempt",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_934764"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.738610",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_002",
+      "interaction_id": "x_935850"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:44.524665",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_937573"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:13.518633",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_937931"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:15.303369",
+      "type": "cook_attempt",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_938147"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:57.047572",
+      "type": "like",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_001",
+      "interaction_id": "x_939159"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:23.484397",
+      "type": "like",
+      "recipe_id": "r_014",
+      "recipe_title": "Veg Pizza",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_941401"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.095955",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_942924"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.162461",
+      "type": "cook_attempt",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_944355"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:08.514796",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_002",
+      "interaction_id": "x_946293"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.007979",
+      "type": "view",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_946349"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:51.758096",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_948151"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:54.374348",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_948490"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:05.355430",
+      "type": "like",
+      "recipe_id": "r_009",
+      "recipe_title": "Aloo Paratha",
+      "user_id": "u_002",
+      "interaction_id": "x_950966"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.054770",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_954911"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:25.253885",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_002",
+      "interaction_id": "x_955272"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:04.007511",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_957232"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.737479",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_959165"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:09.205195",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_960214"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:49.304696",
+      "type": "view",
+      "recipe_id": "r_005",
+      "recipe_title": "Chocolate Cake",
+      "user_id": "u_001",
+      "interaction_id": "x_960319"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.762611",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_960606"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.313339",
+      "type": "view",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_960608"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.329171",
+      "type": "view",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_001",
+      "interaction_id": "x_961398"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.570826",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_9614"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:40.914068",
+      "type": "like",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_963539"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.642502",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_001",
+      "interaction_id": "x_963765"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.397943",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_96793"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.135512",
+      "type": "like",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_967972"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.128447",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_002",
+      "interaction_id": "x_969670"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.134111",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_970519"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:56.350937",
+      "type": "cook_attempt",
+      "recipe_id": "r_006",
+      "recipe_title": "Vada Pav",
+      "user_id": "u_002",
+      "interaction_id": "x_971376"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:26.892431",
+      "type": "like",
+      "recipe_id": "r_015",
+      "recipe_title": "Fruit Salad",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_972451"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.527573",
+      "type": "cook_attempt",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_973211"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:48.120905",
+      "type": "view",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_974762"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.006613",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_977041"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:31.650306",
+      "type": "view",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_979933"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:42.014640",
+      "type": "cook_attempt",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_002",
+      "interaction_id": "x_98041"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:19.174963",
+      "type": "like",
+      "recipe_id": "r_013",
+      "recipe_title": "Dosa",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_9830"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:59.092808",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_001",
+      "interaction_id": "x_986202"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:58.682323",
+      "type": "cook_attempt",
+      "recipe_id": "r_007",
+      "recipe_title": "Egg Fried Rice",
+      "user_id": "u_002",
+      "interaction_id": "x_986538"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:07.158905",
+      "type": "cook_attempt",
+      "recipe_id": "r_010",
+      "recipe_title": "Tomato Soup",
+      "user_id": "u_001",
+      "interaction_id": "x_986554"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:16.607092",
+      "type": "like",
+      "recipe_id": "r_012",
+      "recipe_title": "Idli Sambar",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_987870"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:35.540966",
+      "type": "cook_attempt",
+      "recipe_id": "r_001",
+      "recipe_title": "Paneer Butter Masala",
+      "user_id": "u_001",
+      "interaction_id": "x_988148"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:02.076543",
+      "type": "like",
+      "recipe_id": "r_008",
+      "recipe_title": "Grilled Sandwich",
+      "user_id": "u_002",
+      "interaction_id": "x_990884"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:39.567520",
+      "type": "view",
+      "recipe_id": "r_003",
+      "recipe_title": "Vegan Pasta",
+      "user_id": "u_001",
+      "interaction_id": "x_992025"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:11.541894",
+      "type": "view",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_99391"
+    },
+    {
+      "timestamp": "2025-11-21T14:35:12.369945",
+      "type": "like",
+      "recipe_id": "r_011",
+      "recipe_title": "Chole Bhature",
+      "user_id": "u_001",
+      "interaction_id": "x_994072"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:38.123078",
+      "type": "cook_attempt",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_002",
+      "interaction_id": "x_996588"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:46.923221",
+      "type": "cook_attempt",
+      "recipe_id": "r_004",
+      "recipe_title": "Mushroom Soup",
+      "user_id": "u_seed_chef",
+      "interaction_id": "x_997626"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:33.519174",
+      "type": "cook_attempt",
+      "recipe_id": "r_seed_veg_biryani",
+      "recipe_title": "Vegetable Biryani",
+      "user_id": "u_002",
+      "interaction_id": "x_998372"
+    },
+    {
+      "timestamp": "2025-11-21T14:34:37.237171",
+      "type": "like",
+      "recipe_id": "r_002",
+      "recipe_title": "Chicken Curry",
+      "user_id": "u_001",
+      "interaction_id": "x_998688"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+step_id,recipe_id,order,instruction
+stp_772530c7,r_001,1,Perform step 1
+stp_764bf26d,r_001,2,Perform step 2
+stp_31efd228,r_001,3,Perform step 3
+stp_fbc532b2,r_001,4,Perform step 4
+stp_73415df5,r_002,1,Perform step 1
+stp_dee644b1,r_002,2,Perform step 2
+stp_23053d2f,r_002,3,Perform step 3
+stp_2e27638c,r_002,4,Perform step 4
+stp_3ad5e4d8,r_003,1,Perform step 1
+stp_da787591,r_003,2,Perform step 2
+stp_d5c211e9,r_003,3,Perform step 3
+stp_2e5a8767,r_003,4,Perform step 4
+stp_a7431499,r_004,1,Perform step 1
+stp_d532f72c,r_004,2,Perform step 2
+stp_8d2d6cb0,r_004,3,Perform step 3
+stp_43f57405,r_004,4,Perform step 4
+stp_ab32f1b0,r_005,1,Perform step 1
+stp_c687ae17,r_005,2,Perform step 2
+stp_c054aa93,r_005,3,Perform step 3
+stp_cdca88d7,r_005,4,Perform step 4
+stp_97a3eb0f,r_006,1,Perform step 1
+stp_54bed2ad,r_006,2,Perform step 2
+stp_24cc7d58,r_006,3,Perform step 3
+stp_571a4e8f,r_006,4,Perform step 4
+stp_b21e40e3,r_007,1,Perform step 1
+stp_72ebe1af,r_007,2,Perform step 2
+stp_73fc3ae1,r_007,3,Perform step 3
+stp_7f30ef01,r_007,4,Perform step 4
+stp_fb67f2fd,r_008,1,Perform step 1
+stp_8082a801,r_008,2,Perform step 2
+stp_1f64b3dd,r_008,3,Perform step 3
+stp_20e06501,r_008,4,Perform step 4
+stp_5cfd463f,r_009,1,Perform step 1
+stp_515bf6d3,r_009,2,Perform step 2
+stp_845f9802,r_009,3,Perform step 3
+stp_2cdf956f,r_009,4,Perform step 4
+stp_23e0083a,r_010,1,Perform step 1
+stp_ba048a6a,r_010,2,Perform step 2
+stp_a1d8c11a,r_010,3,Perform step 3
+stp_bd117458,r_010,4,Perform step 4
+stp_6c8ff941,r_011,1,Perform step 1
+stp_2d0d0dda,r_011,2,Perform step 2
+stp_735a65e4,r_011,3,Perform step 3
+stp_b5496c20,r_011,4,Perform step 4
+stp_017abe9e,r_012,1,Perform step 1
+stp_52ca43f8,r_012,2,Perform step 2
+stp_d74fb747,r_012,3,Perform step 3
+stp_097d0c14,r_012,4,Perform step 4
+stp_fbe29eca,r_013,1,Perform step 1
+stp_58028d7d,r_013,2,Perform step 2
+stp_4bf1747b,r_013,3,Perform step 3
+stp_e20c671e,r_013,4,Perform step 4
+stp_5aeeb294,r_014,1,Perform step 1
+stp_4e9cae25,r_014,2,Perform step 2
+stp_83845eb6,r_014,3,Perform step 3
+stp_64cd3008,r_014,4,Perform step 4
+stp_f3563aa1,r_015,1,Perform step 1
+stp_c3f6873d,r_015,2,Perform step 2
+stp_0c61c9ce,r_015,3,Perform step 3
+stp_1a5846fe,r_015,4,Perform step 4
+stp_ff0159a9,r_seed_veg_biryani,1,Take a large bowl and add 1 cup basmati rice.
+stp_7881984f,r_seed_veg_biryani,2,Wash the rice 3-4 times until water is clear.
+stp_648b52e8,r_seed_veg_biryani,3,Add fresh water and soak the rice for 20 minutes.
+stp_14d2818e,r_seed_veg_biryani,4,Take a cooking pot and add 4 cups water.
+stp_149285c3,r_seed_veg_biryani,5,"Add salt, oil, bay leaf, cloves, cardamom, and cinnamon."
+stp_0bd321ad,r_seed_veg_biryani,6,Turn stove to high and bring the water to a boil.
+stp_d580e7dc,r_seed_veg_biryani,7,Drain soaked rice and add it into the boiling pot.
+stp_54f68caa,r_seed_veg_biryani,8,Cook until the rice is 70% done (rice should be soft on outside but firm inside).
+stp_0dfb66bb,r_seed_veg_biryani,9,Turn off heat.
+stp_cce96c90,r_seed_veg_biryani,10,Drain the water and keep the rice aside in the pot.
+stp_2620e143,r_seed_veg_biryani,11,Take a deep pan or kadai.
+stp_3afb581d,r_seed_veg_biryani,12,Add 2 tbsp oil and 1 tbsp ghee. Turn stove to medium heat.
+stp_e9c3d50b,r_seed_veg_biryani,13,Add sliced onion. Cook for 5 minutes until light brown.
+stp_f1786e21,r_seed_veg_biryani,14,Add 1 tbsp ginger-garlic paste. Cook for 1 minute.
+stp_7f7a307e,r_seed_veg_biryani,15,Add chopped tomato. Cook for 3 minutes until soft.
+stp_21420078,r_seed_veg_biryani,16,"Add spice powders: 1/4 tsp turmeric, 1/2 tsp red chili, 1 tsp coriander, 1/2 tsp garam masala, 1 tsp biryani masala."
+stp_d0d61fe6,r_seed_veg_biryani,17,Mix for 30 seconds.
+stp_be6b14ca,r_seed_veg_biryani,18,"Add vegetables (carrot, peas, beans, cauliflower, potato) into the pan."
+stp_6603a7f2,r_seed_veg_biryani,19,Add yogurt and 1 tsp salt.
+stp_039733e9,r_seed_veg_biryani,20,Add 1/4 cup water.
+stp_63f45ab5,r_seed_veg_biryani,21,Cover the pan with a lid. Cook on medium heat for 10 minutes until vegetables are soft.
+stp_9e8387ef,r_seed_veg_biryani,22,Take a large biryani pot.
+stp_2c604fef,r_seed_veg_biryani,23,Add half of the vegetable gravy into the pot.
+stp_a3215a43,r_seed_veg_biryani,24,Add half of the cooked rice over the vegetables.
+stp_43b3bc9e,r_seed_veg_biryani,25,Sprinkle mint and coriander.
+stp_9a0ce4d5,r_seed_veg_biryani,26,Add the remaining vegetable gravy.
+stp_3951045d,r_seed_veg_biryani,27,Add the remaining rice.
+stp_e2a24437,r_seed_veg_biryani,28,Pour warm milk with saffron on top (optional).
+stp_23298b50,r_seed_veg_biryani,29,Close the biryani pot with a tight lid.
+stp_a26b28d2,r_seed_veg_biryani,30,Place the pot on the stove and set heat to low.
+stp_3f8a7539,r_seed_veg_biryani,31,Cook for 15 minutes (Dum cooking).
+stp_e39e5f0e,r_seed_veg_biryani,32,Turn off heat and rest for 5 minutes.
+stp_dd40604d,r_seed_veg_biryani,33,Open the lid.
+stp_456a0b91,r_seed_veg_biryani,34,Mix the biryani gently.
+stp_d2395dd3,r_seed_veg_biryani,35,Serve hot.

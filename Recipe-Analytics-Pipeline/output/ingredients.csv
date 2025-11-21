@@ -1,0 +1,105 @@
+ingredient_id,recipe_id,name,quantity,order
+ing_25b75cee,r_001,Ingredient 0,1 unit,1
+ing_979e6657,r_001,Ingredient 1,1 unit,2
+ing_457bd721,r_001,Ingredient 2,1 unit,3
+ing_efb06738,r_001,Ingredient 3,1 unit,4
+ing_d03605ff,r_001,Ingredient 4,1 unit,5
+ing_1f3ba893,r_002,Ingredient 0,1 unit,1
+ing_26522e51,r_002,Ingredient 1,1 unit,2
+ing_8b5da140,r_002,Ingredient 2,1 unit,3
+ing_262a7d5e,r_002,Ingredient 3,1 unit,4
+ing_c56a8e74,r_002,Ingredient 4,1 unit,5
+ing_0139f662,r_003,Ingredient 0,1 unit,1
+ing_3320fa5b,r_003,Ingredient 1,1 unit,2
+ing_3c325c48,r_003,Ingredient 2,1 unit,3
+ing_71f7c330,r_003,Ingredient 3,1 unit,4
+ing_9284c070,r_003,Ingredient 4,1 unit,5
+ing_ceefc833,r_004,Ingredient 0,1 unit,1
+ing_08ebf13b,r_004,Ingredient 1,1 unit,2
+ing_f4486257,r_004,Ingredient 2,1 unit,3
+ing_2c421ad8,r_004,Ingredient 3,1 unit,4
+ing_b6d3adbb,r_004,Ingredient 4,1 unit,5
+ing_eb4bc514,r_005,Ingredient 0,1 unit,1
+ing_9ea2617d,r_005,Ingredient 1,1 unit,2
+ing_38a6f103,r_005,Ingredient 2,1 unit,3
+ing_a2cc8c50,r_005,Ingredient 3,1 unit,4
+ing_4a75c1c8,r_005,Ingredient 4,1 unit,5
+ing_b85a5297,r_006,Ingredient 0,1 unit,1
+ing_8af3dcff,r_006,Ingredient 1,1 unit,2
+ing_ef7b1010,r_006,Ingredient 2,1 unit,3
+ing_566c2b12,r_006,Ingredient 3,1 unit,4
+ing_9d9ba94f,r_006,Ingredient 4,1 unit,5
+ing_615a48c8,r_007,Ingredient 0,1 unit,1
+ing_4838d4f7,r_007,Ingredient 1,1 unit,2
+ing_2d3dd402,r_007,Ingredient 2,1 unit,3
+ing_79e1d2dc,r_007,Ingredient 3,1 unit,4
+ing_4b87310e,r_007,Ingredient 4,1 unit,5
+ing_bc928925,r_008,Ingredient 0,1 unit,1
+ing_95e3e6e5,r_008,Ingredient 1,1 unit,2
+ing_3292d6c8,r_008,Ingredient 2,1 unit,3
+ing_aab47df0,r_008,Ingredient 3,1 unit,4
+ing_6fdfd0c6,r_008,Ingredient 4,1 unit,5
+ing_5a8c2c8b,r_009,Ingredient 0,1 unit,1
+ing_f3a379c7,r_009,Ingredient 1,1 unit,2
+ing_e5eab420,r_009,Ingredient 2,1 unit,3
+ing_bcba525b,r_009,Ingredient 3,1 unit,4
+ing_74cfcef0,r_009,Ingredient 4,1 unit,5
+ing_5bd6bd68,r_010,Ingredient 0,1 unit,1
+ing_f9bb7c31,r_010,Ingredient 1,1 unit,2
+ing_a3773a45,r_010,Ingredient 2,1 unit,3
+ing_d5dd9adf,r_010,Ingredient 3,1 unit,4
+ing_71e21383,r_010,Ingredient 4,1 unit,5
+ing_20ef478a,r_011,Ingredient 0,1 unit,1
+ing_84ae4b4e,r_011,Ingredient 1,1 unit,2
+ing_694b5fb0,r_011,Ingredient 2,1 unit,3
+ing_3af4920f,r_011,Ingredient 3,1 unit,4
+ing_c70ee180,r_011,Ingredient 4,1 unit,5
+ing_fead7132,r_012,Ingredient 0,1 unit,1
+ing_9f6fc76f,r_012,Ingredient 1,1 unit,2
+ing_07cf57cc,r_012,Ingredient 2,1 unit,3
+ing_3a513eb8,r_012,Ingredient 3,1 unit,4
+ing_e2ca0919,r_012,Ingredient 4,1 unit,5
+ing_97450a0e,r_013,Ingredient 0,1 unit,1
+ing_dd478fc6,r_013,Ingredient 1,1 unit,2
+ing_a7401cc1,r_013,Ingredient 2,1 unit,3
+ing_88c6f9e5,r_013,Ingredient 3,1 unit,4
+ing_7d429c6b,r_013,Ingredient 4,1 unit,5
+ing_bbce3f1c,r_014,Ingredient 0,1 unit,1
+ing_85dbd742,r_014,Ingredient 1,1 unit,2
+ing_ca1deade,r_014,Ingredient 2,1 unit,3
+ing_661509d8,r_014,Ingredient 3,1 unit,4
+ing_d565c349,r_014,Ingredient 4,1 unit,5
+ing_facb3a95,r_015,Ingredient 0,1 unit,1
+ing_09fc8f7b,r_015,Ingredient 1,1 unit,2
+ing_717b52e5,r_015,Ingredient 2,1 unit,3
+ing_d58450e6,r_015,Ingredient 3,1 unit,4
+ing_70d96a37,r_015,Ingredient 4,1 unit,5
+ing_08bba561,r_seed_veg_biryani,Basmati rice,1 cup (200 g),1
+ing_bb9daa2d,r_seed_veg_biryani,Water,4 cups,2
+ing_4b67585a,r_seed_veg_biryani,Salt,1/2 teaspoon,3
+ing_595366e2,r_seed_veg_biryani,Oil,1 teaspoon,4
+ing_dfa99f21,r_seed_veg_biryani,Bay leaf,1,5
+ing_5841583c,r_seed_veg_biryani,Cloves,3,6
+ing_94b84434,r_seed_veg_biryani,Green cardamom,2,7
+ing_590d8ef3,r_seed_veg_biryani,Cinnamon,1 small stick (2 cm),8
+ing_bafa832c,r_seed_veg_biryani,Carrot,1/2 cup,9
+ing_701c90be,r_seed_veg_biryani,Peas,1/4 cup,10
+ing_63eae85a,r_seed_veg_biryani,Beans,1/2 cup,11
+ing_5c5b3563,r_seed_veg_biryani,Cauliflower,1/2 cup,12
+ing_7c528a24,r_seed_veg_biryani,Potato,1/2 cup,13
+ing_8b1aade9,r_seed_veg_biryani,Oil (gravy),2 tablespoons,14
+ing_a9273d27,r_seed_veg_biryani,Ghee,1 tablespoon,15
+ing_7195527d,r_seed_veg_biryani,Onion (sliced),1 medium,16
+ing_eb8e83df,r_seed_veg_biryani,Tomato (chopped),1 medium,17
+ing_fcc634fa,r_seed_veg_biryani,Ginger-garlic paste,1 tablespoon,18
+ing_27c46607,r_seed_veg_biryani,Curd / Yogurt,1/4 cup,19
+ing_b41434d2,r_seed_veg_biryani,Turmeric powder,1/4 teaspoon,20
+ing_ebef2971,r_seed_veg_biryani,Red chili powder,1/2 teaspoon,21
+ing_2fdb87b5,r_seed_veg_biryani,Coriander powder,1 teaspoon,22
+ing_fa696b30,r_seed_veg_biryani,Garam masala,1/2 teaspoon,23
+ing_b03ab300,r_seed_veg_biryani,Biryani masala,1 teaspoon,24
+ing_a275162c,r_seed_veg_biryani,Salt (gravy),1 teaspoon,25
+ing_bdb6bbc4,r_seed_veg_biryani,Mint leaves,2 tablespoons,26
+ing_110b3500,r_seed_veg_biryani,Coriander leaves,2 tablespoons,27
+ing_0a6d13e1,r_seed_veg_biryani,Warm milk,2 tablespoons,28
+ing_6fe902bc,r_seed_veg_biryani,Saffron,3-4 strands (optional),29

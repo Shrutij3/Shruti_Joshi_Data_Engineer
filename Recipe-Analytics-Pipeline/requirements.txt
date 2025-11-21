@@ -1,0 +1,6 @@
+google-cloud-firestore
+firebase-admin
+pandas
+numpy
+matplotlib
+python etl.py

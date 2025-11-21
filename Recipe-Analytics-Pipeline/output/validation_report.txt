@@ -1,0 +1,12 @@
+VALIDATION REPORT
+=================
+
+=== Recipe Validation ===
+Total recipes: 16
+Valid recipes: 16
+Invalid recipes: 0
+
+=== Interaction Validation ===
+Total interactions: 748
+Invalid interactions: 0
+

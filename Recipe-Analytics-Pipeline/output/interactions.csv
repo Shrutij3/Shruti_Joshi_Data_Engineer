@@ -1,0 +1,749 @@
+timestamp,type,recipe_id,recipe_title,user_id,interaction_id
+2025-11-21T14:34:55.979016,cook_attempt,r_006,Vada Pav,u_002,x_10012
+2025-11-21T14:34:48.950320,view,r_005,Chocolate Cake,u_002,x_100159
+2025-11-21T14:35:11.199671,view,r_011,Chole Bhature,u_001,x_10175
+2025-11-21T14:35:22.636394,cook_attempt,r_014,Veg Pizza,u_002,x_102280
+2025-11-21T14:34:52.734980,cook_attempt,r_006,Vada Pav,u_seed_chef,x_104260
+2025-11-21T14:34:42.212955,like,r_003,Vegan Pasta,u_seed_chef,x_105188
+2025-11-21T14:34:48.060240,view,r_004,Mushroom Soup,u_002,x_105876
+2025-11-21T14:35:08.597538,like,r_010,Tomato Soup,u_001,x_106054
+2025-11-21T14:35:18.317164,like,r_013,Dosa,u_002,x_106704
+2025-11-21T14:35:22.241711,like,r_013,Dosa,u_001,x_107588
+2025-11-21T14:35:18.392829,like,r_013,Dosa,u_002,x_108103
+2025-11-21T14:35:10.854768,like,r_011,Chole Bhature,u_001,x_108642
+2025-11-21T14:35:13.455925,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_109943
+2025-11-21T14:34:40.228988,like,r_003,Vegan Pasta,u_seed_chef,x_110953
+2025-11-21T14:35:19.093093,like,r_013,Dosa,u_002,x_110961
+2025-11-21T14:35:12.460299,view,r_011,Chole Bhature,u_seed_chef,x_113323
+2025-11-21T14:34:32.472279,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_114883
+2025-11-21T14:34:39.646749,cook_attempt,r_003,Vegan Pasta,u_002,x_11545
+2025-11-21T14:35:27.527439,view,r_015,Fruit Salad,u_seed_chef,x_115846
+2025-11-21T14:34:48.411537,view,r_004,Mushroom Soup,u_002,x_11590
+2025-11-21T14:35:15.832540,cook_attempt,r_012,Idli Sambar,u_001,x_116208
+2025-11-21T14:34:53.536997,cook_attempt,r_006,Vada Pav,u_001,x_116311
+2025-11-21T14:35:07.876002,cook_attempt,r_010,Tomato Soup,u_002,x_119840
+2025-11-21T14:35:27.307496,view,r_015,Fruit Salad,u_seed_chef,x_120134
+2025-11-21T14:35:01.375438,view,r_008,Grilled Sandwich,u_seed_chef,x_1202
+2025-11-21T14:34:42.879605,like,r_004,Mushroom Soup,u_002,x_120801
+2025-11-21T14:34:49.565292,view,r_005,Chocolate Cake,u_001,x_121573
+2025-11-21T14:34:43.122151,view,r_004,Mushroom Soup,u_001,x_123068
+2025-11-21T14:35:09.279011,like,r_010,Tomato Soup,u_001,x_127357
+2025-11-21T14:35:25.765558,view,r_015,Fruit Salad,u_002,x_127385
+2025-11-21T14:35:19.265525,cook_attempt,r_013,Dosa,u_002,x_128486
+2025-11-21T14:35:05.479404,cook_attempt,r_009,Aloo Paratha,u_001,x_129263
+2025-11-21T14:34:47.098967,view,r_004,Mushroom Soup,u_seed_chef,x_130269
+2025-11-21T14:35:15.879259,cook_attempt,r_012,Idli Sambar,u_002,x_130896
+2025-11-21T14:34:57.523882,view,r_007,Egg Fried Rice,u_001,x_13300
+2025-11-21T14:34:32.713619,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_001,x_133022
+2025-11-21T14:35:18.521420,view,r_013,Dosa,u_seed_chef,x_134475
+2025-11-21T14:35:04.341819,view,r_008,Grilled Sandwich,u_002,x_135412
+2025-11-21T14:34:41.692638,like,r_003,Vegan Pasta,u_seed_chef,x_137574
+2025-11-21T14:34:48.589037,view,r_004,Mushroom Soup,u_seed_chef,x_138335
+2025-11-21T14:34:41.519556,view,r_003,Vegan Pasta,u_001,x_138938
+2025-11-21T14:34:54.557622,view,r_006,Vada Pav,u_001,x_14113
+2025-11-21T14:35:07.523083,like,r_010,Tomato Soup,u_002,x_142392
+2025-11-21T14:35:08.156926,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_143061
+2025-11-21T14:35:17.240498,view,r_013,Dosa,u_seed_chef,x_143064
+2025-11-21T14:34:41.373521,view,r_003,Vegan Pasta,u_seed_chef,x_14418
+2025-11-21T14:35:12.606117,like,r_011,Chole Bhature,u_seed_chef,x_145758
+2025-11-21T14:35:05.252887,cook_attempt,r_009,Aloo Paratha,u_001,x_147345
+2025-11-21T14:35:13.688809,like,r_011,Chole Bhature,u_001,x_147369
+2025-11-21T14:35:25.934996,view,r_015,Fruit Salad,u_002,x_147796
+2025-11-21T14:34:41.840883,cook_attempt,r_003,Vegan Pasta,u_001,x_147829
+2025-11-21T14:34:34.437543,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_149619
+2025-11-21T14:35:09.526834,cook_attempt,r_011,Chole Bhature,u_002,x_157352
+2025-11-21T14:34:40.360253,cook_attempt,r_003,Vegan Pasta,u_002,x_158492
+2025-11-21T14:34:43.842532,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_159716
+2025-11-21T14:35:21.327300,like,r_013,Dosa,u_seed_chef,x_161894
+2025-11-21T14:35:20.975169,like,r_013,Dosa,u_002,x_161906
+2025-11-21T14:34:44.058739,like,r_004,Mushroom Soup,u_002,x_162328
+2025-11-21T14:34:55.487327,view,r_006,Vada Pav,u_001,x_163727
+2025-11-21T14:34:55.672278,cook_attempt,r_006,Vada Pav,u_002,x_164468
+2025-11-21T14:34:43.217182,cook_attempt,r_004,Mushroom Soup,u_002,x_164859
+2025-11-21T14:35:15.491635,like,r_012,Idli Sambar,u_002,x_165045
+2025-11-21T14:34:53.608342,view,r_006,Vada Pav,u_001,x_165619
+2025-11-21T14:35:26.090169,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_16723
+2025-11-21T14:35:22.928034,like,r_014,Veg Pizza,u_seed_chef,x_168503
+2025-11-21T14:34:46.568136,view,r_004,Mushroom Soup,u_002,x_16856
+2025-11-21T14:34:40.150112,cook_attempt,r_003,Vegan Pasta,u_seed_chef,x_168817
+2025-11-21T14:34:51.660277,like,r_006,Vada Pav,u_002,x_168857
+2025-11-21T14:34:53.712225,view,r_006,Vada Pav,u_002,x_168942
+2025-11-21T14:35:04.721202,cook_attempt,r_008,Grilled Sandwich,u_001,x_169607
+2025-11-21T14:35:20.261205,like,r_013,Dosa,u_002,x_17004
+2025-11-21T14:34:50.059408,view,r_005,Chocolate Cake,u_001,x_170686
+2025-11-21T14:35:10.448273,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_171798
+2025-11-21T14:35:14.559434,cook_attempt,r_011,Chole Bhature,u_001,x_174336
+2025-11-21T14:35:02.253063,cook_attempt,r_008,Grilled Sandwich,u_001,x_174984
+2025-11-21T14:34:54.696983,view,r_006,Vada Pav,u_002,x_175203
+2025-11-21T14:35:11.134461,cook_attempt,r_011,Chole Bhature,u_002,x_17583
+2025-11-21T14:34:34.682783,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_001,x_176034
+2025-11-21T14:34:54.089188,like,r_006,Vada Pav,u_seed_chef,x_176422
+2025-11-21T14:35:10.002878,view,r_011,Chole Bhature,u_002,x_177497
+2025-11-21T14:34:50.777451,cook_attempt,r_005,Chocolate Cake,u_002,x_178005
+2025-11-21T14:34:34.004692,like,r_seed_veg_biryani,Vegetable Biryani,u_001,x_179320
+2025-11-21T14:35:24.480786,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_179437
+2025-11-21T14:35:09.401807,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_179495
+2025-11-21T14:35:18.161506,cook_attempt,r_013,Dosa,u_002,x_18014
+2025-11-21T14:34:55.735287,like,r_006,Vada Pav,u_seed_chef,x_181965
+2025-11-21T14:34:58.845624,view,r_007,Egg Fried Rice,u_002,x_183264
+2025-11-21T14:34:44.372753,like,r_004,Mushroom Soup,u_seed_chef,x_185733
+2025-11-21T14:34:54.845706,like,r_006,Vada Pav,u_002,x_186240
+2025-11-21T14:34:50.413956,cook_attempt,r_005,Chocolate Cake,u_seed_chef,x_186298
+2025-11-21T14:34:34.528148,like,r_seed_veg_biryani,Vegetable Biryani,u_002,x_187055
+2025-11-21T14:35:06.371852,view,r_009,Aloo Paratha,u_seed_chef,x_187237
+2025-11-21T14:34:40.635720,like,r_003,Vegan Pasta,u_001,x_187388
+2025-11-21T14:34:55.423089,like,r_006,Vada Pav,u_seed_chef,x_187571
+2025-11-21T14:34:57.444685,like,r_007,Egg Fried Rice,u_seed_chef,x_188564
+2025-11-21T14:35:24.811776,view,r_015,Fruit Salad,u_002,x_189129
+2025-11-21T14:35:23.300876,like,r_014,Veg Pizza,u_002,x_190433
+2025-11-21T14:35:18.682351,like,r_013,Dosa,u_001,x_191173
+2025-11-21T14:35:09.767982,view,r_011,Chole Bhature,u_001,x_191598
+2025-11-21T14:35:21.822615,like,r_013,Dosa,u_002,x_193544
+2025-11-21T14:35:00.522238,cook_attempt,r_008,Grilled Sandwich,u_002,x_193701
+2025-11-21T14:35:19.674370,like,r_013,Dosa,u_seed_chef,x_194375
+2025-11-21T14:35:25.615412,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_195941
+2025-11-21T14:34:45.321290,view,r_004,Mushroom Soup,u_002,x_197796
+2025-11-21T14:34:37.162330,cook_attempt,r_002,Chicken Curry,u_001,x_197921
+2025-11-21T14:35:22.878832,cook_attempt,r_014,Veg Pizza,u_001,x_199949
+2025-11-21T14:34:56.396829,like,r_006,Vada Pav,u_seed_chef,x_201796
+2025-11-21T14:35:08.715260,like,r_010,Tomato Soup,u_002,x_20297
+2025-11-21T14:35:06.518902,view,r_009,Aloo Paratha,u_seed_chef,x_203016
+2025-11-21T14:35:01.697950,cook_attempt,r_008,Grilled Sandwich,u_001,x_206856
+2025-11-21T14:34:41.948126,like,r_003,Vegan Pasta,u_001,x_207277
+2025-11-21T14:34:55.319376,cook_attempt,r_006,Vada Pav,u_002,x_207509
+2025-11-21T14:35:24.578585,cook_attempt,r_015,Fruit Salad,u_002,x_207850
+2025-11-21T14:35:15.997201,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_210341
+2025-11-21T14:35:27.219573,view,r_015,Fruit Salad,u_seed_chef,x_21160
+2025-11-21T14:34:43.517308,view,r_004,Mushroom Soup,u_001,x_211875
+2025-11-21T14:35:15.138473,like,r_012,Idli Sambar,u_seed_chef,x_212341
+2025-11-21T14:35:14.278118,cook_attempt,r_011,Chole Bhature,u_002,x_215684
+2025-11-21T14:35:07.278987,view,r_010,Tomato Soup,u_001,x_21905
+2025-11-21T14:34:40.755776,like,r_003,Vegan Pasta,u_002,x_219806
+2025-11-21T14:34:35.046935,cook_attempt,r_001,Paneer Butter Masala,u_002,x_220647
+2025-11-21T14:34:34.871648,like,r_001,Paneer Butter Masala,u_seed_chef,x_221580
+2025-11-21T14:34:56.889852,like,r_006,Vada Pav,u_seed_chef,x_224313
+2025-11-21T14:35:04.409226,view,r_008,Grilled Sandwich,u_002,x_225437
+2025-11-21T14:35:07.801951,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_226333
+2025-11-21T14:35:16.397822,like,r_012,Idli Sambar,u_002,x_226712
+2025-11-21T14:35:27.683858,view,r_015,Fruit Salad,u_001,x_228354
+2025-11-21T14:34:34.959564,cook_attempt,r_001,Paneer Butter Masala,u_seed_chef,x_228644
+2025-11-21T14:35:19.805405,view,r_013,Dosa,u_002,x_230320
+2025-11-21T14:34:40.973101,view,r_003,Vegan Pasta,u_002,x_232102
+2025-11-21T14:34:47.160492,like,r_004,Mushroom Soup,u_001,x_232540
+2025-11-21T14:35:26.755867,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_233348
+2025-11-21T14:35:17.968328,cook_attempt,r_013,Dosa,u_001,x_233736
+2025-11-21T14:34:37.686054,cook_attempt,r_002,Chicken Curry,u_002,x_234686
+2025-11-21T14:34:38.611360,view,r_002,Chicken Curry,u_001,x_235446
+2025-11-21T14:35:09.478662,cook_attempt,r_011,Chole Bhature,u_002,x_235462
+2025-11-21T14:35:13.290023,like,r_011,Chole Bhature,u_001,x_236166
+2025-11-21T14:35:00.089376,like,r_008,Grilled Sandwich,u_001,x_237649
+2025-11-21T14:35:12.294390,like,r_011,Chole Bhature,u_001,x_238766
+2025-11-21T14:35:04.933551,cook_attempt,r_008,Grilled Sandwich,u_002,x_239034
+2025-11-21T14:35:02.724545,like,r_008,Grilled Sandwich,u_001,x_239373
+2025-11-21T14:35:05.003270,like,r_008,Grilled Sandwich,u_seed_chef,x_239928
+2025-11-21T14:34:46.853921,like,r_004,Mushroom Soup,u_seed_chef,x_240866
+2025-11-21T14:35:17.801145,like,r_013,Dosa,u_002,x_241278
+2025-11-21T14:34:36.685428,cook_attempt,r_002,Chicken Curry,u_002,x_243183
+2025-11-21T14:35:26.985702,like,r_015,Fruit Salad,u_001,x_243826
+2025-11-21T14:35:07.081812,like,r_010,Tomato Soup,u_001,x_245345
+2025-11-21T14:35:07.607574,view,r_010,Tomato Soup,u_002,x_246528
+2025-11-21T14:34:58.386652,view,r_007,Egg Fried Rice,u_001,x_247358
+2025-11-21T14:34:31.856568,view,r_seed_veg_biryani,Vegetable Biryani,u_001,x_249206
+2025-11-21T14:35:05.925369,like,r_009,Aloo Paratha,u_002,x_24976
+2025-11-21T14:35:07.726857,view,r_010,Tomato Soup,u_002,x_250139
+2025-11-21T14:34:44.700080,view,r_004,Mushroom Soup,u_002,x_250954
+2025-11-21T14:34:49.814146,cook_attempt,r_005,Chocolate Cake,u_seed_chef,x_251508
+2025-11-21T14:35:28.084677,view,r_015,Fruit Salad,u_seed_chef,x_25532
+2025-11-21T14:35:09.923660,cook_attempt,r_011,Chole Bhature,u_002,x_255339
+2025-11-21T14:35:14.478700,cook_attempt,r_011,Chole Bhature,u_001,x_258089
+2025-11-21T14:35:24.642052,like,r_015,Fruit Salad,u_001,x_258185
+2025-11-21T14:34:46.172652,like,r_004,Mushroom Soup,u_002,x_26142
+2025-11-21T14:34:58.593130,like,r_007,Egg Fried Rice,u_001,x_261720
+2025-11-21T14:35:17.886547,cook_attempt,r_013,Dosa,u_002,x_263303
+2025-11-21T14:34:44.934244,like,r_004,Mushroom Soup,u_002,x_263491
+2025-11-21T14:34:37.111363,like,r_002,Chicken Curry,u_002,x_265154
+2025-11-21T14:35:01.862311,cook_attempt,r_008,Grilled Sandwich,u_001,x_268845
+2025-11-21T14:34:38.821880,cook_attempt,r_002,Chicken Curry,u_002,x_269046
+2025-11-21T14:35:12.852664,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_270486
+2025-11-21T14:35:06.843345,like,r_010,Tomato Soup,u_001,x_273160
+2025-11-21T14:35:21.054646,view,r_013,Dosa,u_001,x_273253
+2025-11-21T14:35:27.937953,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_27386
+2025-11-21T14:34:42.099384,view,r_003,Vegan Pasta,u_002,x_275559
+2025-11-21T14:35:23.838360,cook_attempt,r_014,Veg Pizza,u_001,x_27559
+2025-11-21T14:35:14.731228,like,r_012,Idli Sambar,u_seed_chef,x_276693
+2025-11-21T14:35:06.193466,like,r_009,Aloo Paratha,u_002,x_278483
+2025-11-21T14:35:14.814777,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_279199
+2025-11-21T14:34:56.197943,view,r_006,Vada Pav,u_001,x_279339
+2025-11-21T14:34:47.649295,like,r_004,Mushroom Soup,u_seed_chef,x_280812
+2025-11-21T14:35:15.222206,view,r_012,Idli Sambar,u_002,x_283350
+2025-11-21T14:34:55.177863,cook_attempt,r_006,Vada Pav,u_002,x_283633
+2025-11-21T14:34:54.764473,like,r_006,Vada Pav,u_001,x_284853
+2025-11-21T14:35:02.641209,view,r_008,Grilled Sandwich,u_001,x_285506
+2025-11-21T14:35:16.044981,view,r_012,Idli Sambar,u_002,x_286258
+2025-11-21T14:35:17.018028,like,r_013,Dosa,u_001,x_286870
+2025-11-21T14:34:35.124567,view,r_001,Paneer Butter Masala,u_001,x_288523
+2025-11-21T14:35:17.573663,view,r_013,Dosa,u_seed_chef,x_288936
+2025-11-21T14:35:07.958548,like,r_010,Tomato Soup,u_seed_chef,x_290560
+2025-11-21T14:34:42.275139,cook_attempt,r_003,Vegan Pasta,u_002,x_293218
+2025-11-21T14:34:57.609491,like,r_007,Egg Fried Rice,u_seed_chef,x_29552
+2025-11-21T14:35:23.952816,view,r_014,Veg Pizza,u_002,x_299400
+2025-11-21T14:35:08.078756,like,r_010,Tomato Soup,u_002,x_299889
+2025-11-21T14:35:03.050503,cook_attempt,r_008,Grilled Sandwich,u_001,x_302133
+2025-11-21T14:35:10.407871,like,r_011,Chole Bhature,u_seed_chef,x_30247
+2025-11-21T14:34:37.764029,view,r_002,Chicken Curry,u_002,x_30273
+2025-11-21T14:35:13.879605,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_305960
+2025-11-21T14:34:57.364500,view,r_007,Egg Fried Rice,u_seed_chef,x_307500
+2025-11-21T14:34:56.969850,like,r_006,Vada Pav,u_002,x_307526
+2025-11-21T14:35:14.978440,cook_attempt,r_012,Idli Sambar,u_002,x_310831
+2025-11-21T14:35:12.969768,view,r_011,Chole Bhature,u_seed_chef,x_310955
+2025-11-21T14:34:32.645139,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_312298
+2025-11-21T14:35:19.741844,like,r_013,Dosa,u_seed_chef,x_314883
+2025-11-21T14:35:04.166145,cook_attempt,r_008,Grilled Sandwich,u_seed_chef,x_314954
+2025-11-21T14:34:40.009775,cook_attempt,r_003,Vegan Pasta,u_002,x_317755
+2025-11-21T14:35:04.244667,view,r_008,Grilled Sandwich,u_001,x_318251
+2025-11-21T14:34:54.924933,view,r_006,Vada Pav,u_seed_chef,x_319906
+2025-11-21T14:34:32.755382,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_32151
+2025-11-21T14:34:35.833299,cook_attempt,r_001,Paneer Butter Masala,u_seed_chef,x_321922
+2025-11-21T14:34:42.964636,view,r_004,Mushroom Soup,u_001,x_322319
+2025-11-21T14:35:16.795540,cook_attempt,r_013,Dosa,u_seed_chef,x_322637
+2025-11-21T14:34:40.518159,cook_attempt,r_003,Vegan Pasta,u_002,x_322764
+2025-11-21T14:34:50.687906,like,r_005,Chocolate Cake,u_002,x_322794
+2025-11-21T14:34:55.081736,like,r_006,Vada Pav,u_seed_chef,x_323188
+2025-11-21T14:34:40.282235,cook_attempt,r_003,Vegan Pasta,u_002,x_323541
+2025-11-21T14:35:20.396485,cook_attempt,r_013,Dosa,u_seed_chef,x_324199
+2025-11-21T14:35:08.002686,like,r_010,Tomato Soup,u_001,x_324701
+2025-11-21T14:35:15.400438,view,r_012,Idli Sambar,u_002,x_325268
+2025-11-21T14:35:10.997370,like,r_011,Chole Bhature,u_002,x_326408
+2025-11-21T14:34:52.418313,view,r_006,Vada Pav,u_002,x_326448
+2025-11-21T14:35:26.199016,view,r_015,Fruit Salad,u_seed_chef,x_328067
+2025-11-21T14:35:23.437368,like,r_014,Veg Pizza,u_seed_chef,x_328947
+2025-11-21T14:35:04.655102,like,r_008,Grilled Sandwich,u_002,x_329730
+2025-11-21T14:34:32.815008,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_33013
+2025-11-21T14:35:18.079118,cook_attempt,r_013,Dosa,u_002,x_334527
+2025-11-21T14:34:56.597487,like,r_006,Vada Pav,u_seed_chef,x_334798
+2025-11-21T14:35:01.252489,like,r_008,Grilled Sandwich,u_001,x_335144
+2025-11-21T14:34:50.869947,like,r_005,Chocolate Cake,u_002,x_337602
+2025-11-21T14:34:38.043643,like,r_002,Chicken Curry,u_001,x_338295
+2025-11-21T14:35:22.195468,cook_attempt,r_013,Dosa,u_002,x_341114
+2025-11-21T14:35:00.395716,like,r_008,Grilled Sandwich,u_001,x_341366
+2025-11-21T14:35:25.093425,view,r_015,Fruit Salad,u_seed_chef,x_341763
+2025-11-21T14:34:45.924789,like,r_004,Mushroom Soup,u_001,x_342834
+2025-11-21T14:34:42.805093,like,r_004,Mushroom Soup,u_001,x_343365
+2025-11-21T14:34:41.206359,view,r_003,Vegan Pasta,u_002,x_344422
+2025-11-21T14:34:46.795577,view,r_004,Mushroom Soup,u_002,x_34465
+2025-11-21T14:34:38.537235,like,r_002,Chicken Curry,u_002,x_345608
+2025-11-21T14:35:22.350076,cook_attempt,r_014,Veg Pizza,u_001,x_346140
+2025-11-21T14:35:00.459020,like,r_008,Grilled Sandwich,u_seed_chef,x_346412
+2025-11-21T14:35:18.920462,cook_attempt,r_013,Dosa,u_002,x_347657
+2025-11-21T14:34:50.934665,like,r_005,Chocolate Cake,u_001,x_348106
+2025-11-21T14:34:54.610137,cook_attempt,r_006,Vada Pav,u_seed_chef,x_349528
+2025-11-21T14:34:50.134241,view,r_005,Chocolate Cake,u_002,x_35016
+2025-11-21T14:34:58.764195,cook_attempt,r_007,Egg Fried Rice,u_001,x_350358
+2025-11-21T14:35:23.792943,view,r_014,Veg Pizza,u_seed_chef,x_350857
+2025-11-21T14:35:03.786490,like,r_008,Grilled Sandwich,u_seed_chef,x_352108
+2025-11-21T14:34:34.132781,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_355273
+2025-11-21T14:34:40.847498,cook_attempt,r_003,Vegan Pasta,u_002,x_355764
+2025-11-21T14:34:35.973238,like,r_001,Paneer Butter Masala,u_seed_chef,x_358771
+2025-11-21T14:34:33.293042,like,r_seed_veg_biryani,Vegetable Biryani,u_002,x_359001
+2025-11-21T14:34:56.739021,view,r_006,Vada Pav,u_002,x_36072
+2025-11-21T14:35:00.607334,like,r_008,Grilled Sandwich,u_seed_chef,x_360998
+2025-11-21T14:34:56.278875,cook_attempt,r_006,Vada Pav,u_001,x_361501
+2025-11-21T14:35:07.363778,view,r_010,Tomato Soup,u_seed_chef,x_361506
+2025-11-21T14:35:14.026957,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_362068
+2025-11-21T14:34:44.136489,like,r_004,Mushroom Soup,u_seed_chef,x_3629
+2025-11-21T14:34:35.327115,cook_attempt,r_001,Paneer Butter Masala,u_001,x_366255
+2025-11-21T14:34:52.109681,view,r_006,Vada Pav,u_001,x_36715
+2025-11-21T14:35:06.573625,like,r_009,Aloo Paratha,u_002,x_369342
+2025-11-21T14:35:03.686979,like,r_008,Grilled Sandwich,u_001,x_369421
+2025-11-21T14:34:55.806706,cook_attempt,r_006,Vada Pav,u_001,x_369515
+2025-11-21T14:35:27.463175,like,r_015,Fruit Salad,u_001,x_370102
+2025-11-21T14:34:35.769091,view,r_001,Paneer Butter Masala,u_002,x_370466
+2025-11-21T14:35:12.649742,cook_attempt,r_011,Chole Bhature,u_001,x_372149
+2025-11-21T14:35:19.396841,cook_attempt,r_013,Dosa,u_001,x_373947
+2025-11-21T14:35:10.297025,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_374056
+2025-11-21T14:35:16.164705,view,r_012,Idli Sambar,u_001,x_375125
+2025-11-21T14:34:32.934502,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_377918
+2025-11-21T14:35:21.874635,view,r_013,Dosa,u_001,x_379136
+2025-11-21T14:34:34.364908,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_002,x_380114
+2025-11-21T14:34:58.944166,cook_attempt,r_007,Egg Fried Rice,u_002,x_380440
+2025-11-21T14:34:46.653958,like,r_004,Mushroom Soup,u_seed_chef,x_388245
+2025-11-21T14:34:33.116113,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_389774
+2025-11-21T14:35:09.718834,like,r_011,Chole Bhature,u_seed_chef,x_390410
+2025-11-21T14:35:28.027569,cook_attempt,r_015,Fruit Salad,u_001,x_391253
+2025-11-21T14:35:25.850991,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_391774
+2025-11-21T14:35:24.344093,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_39264
+2025-11-21T14:34:36.442959,cook_attempt,r_002,Chicken Curry,u_002,x_392677
+2025-11-21T14:34:42.490643,like,r_004,Mushroom Soup,u_seed_chef,x_394106
+2025-11-21T14:34:33.713572,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_394781
+2025-11-21T14:35:04.809592,like,r_008,Grilled Sandwich,u_001,x_394936
+2025-11-21T14:34:48.257144,like,r_004,Mushroom Soup,u_seed_chef,x_395352
+2025-11-21T14:35:27.845232,like,r_015,Fruit Salad,u_seed_chef,x_396118
+2025-11-21T14:34:36.808327,view,r_002,Chicken Curry,u_seed_chef,x_397627
+2025-11-21T14:35:02.812747,view,r_008,Grilled Sandwich,u_seed_chef,x_397704
+2025-11-21T14:35:20.002713,cook_attempt,r_013,Dosa,u_002,x_397998
+2025-11-21T14:34:48.181084,view,r_004,Mushroom Soup,u_001,x_400340
+2025-11-21T14:35:24.727120,like,r_015,Fruit Salad,u_002,x_400463
+2025-11-21T14:34:57.807402,like,r_007,Egg Fried Rice,u_seed_chef,x_401251
+2025-11-21T14:35:20.884980,like,r_013,Dosa,u_001,x_402316
+2025-11-21T14:34:32.512134,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_404197
+2025-11-21T14:35:26.014396,view,r_015,Fruit Salad,u_001,x_405238
+2025-11-21T14:34:53.414511,like,r_006,Vada Pav,u_001,x_408049
+2025-11-21T14:35:06.734449,view,r_009,Aloo Paratha,u_001,x_410619
+2025-11-21T14:35:04.875922,cook_attempt,r_008,Grilled Sandwich,u_002,x_415545
+2025-11-21T14:35:02.117786,view,r_008,Grilled Sandwich,u_seed_chef,x_417791
+2025-11-21T14:35:23.559257,like,r_014,Veg Pizza,u_seed_chef,x_418688
+2025-11-21T14:34:43.760524,like,r_004,Mushroom Soup,u_001,x_419226
+2025-11-21T14:34:31.291600,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_419385
+2025-11-21T14:35:00.013492,cook_attempt,r_008,Grilled Sandwich,u_002,x_420682
+2025-11-21T14:35:09.325472,like,r_010,Tomato Soup,u_001,x_423787
+2025-11-21T14:34:39.484666,cook_attempt,r_003,Vegan Pasta,u_seed_chef,x_425066
+2025-11-21T14:35:19.562310,view,r_013,Dosa,u_seed_chef,x_426054
+2025-11-21T14:35:05.842678,cook_attempt,r_009,Aloo Paratha,u_seed_chef,x_428389
+2025-11-21T14:34:42.327747,view,r_003,Vegan Pasta,u_001,x_428494
+2025-11-21T14:35:10.220179,view,r_011,Chole Bhature,u_seed_chef,x_428632
+2025-11-21T14:34:51.209424,cook_attempt,r_005,Chocolate Cake,u_001,x_428973
+2025-11-21T14:34:46.412090,like,r_004,Mushroom Soup,u_001,x_430432
+2025-11-21T14:34:45.560292,like,r_004,Mushroom Soup,u_seed_chef,x_431371
+2025-11-21T14:34:39.061779,like,r_002,Chicken Curry,u_001,x_431404
+2025-11-21T14:34:51.549411,view,r_006,Vada Pav,u_001,x_43409
+2025-11-21T14:34:57.131950,view,r_007,Egg Fried Rice,u_seed_chef,x_436662
+2025-11-21T14:35:24.399656,cook_attempt,r_015,Fruit Salad,u_001,x_436954
+2025-11-21T14:35:10.643864,cook_attempt,r_011,Chole Bhature,u_002,x_439628
+2025-11-21T14:35:13.958908,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_440871
+2025-11-21T14:34:42.418264,cook_attempt,r_004,Mushroom Soup,u_002,x_440955
+2025-11-21T14:35:17.445358,view,r_013,Dosa,u_002,x_441408
+2025-11-21T14:35:17.320658,view,r_013,Dosa,u_002,x_442691
+2025-11-21T14:35:07.677854,view,r_010,Tomato Soup,u_seed_chef,x_443320
+2025-11-21T14:35:06.644017,cook_attempt,r_009,Aloo Paratha,u_002,x_443752
+2025-11-21T14:35:14.178131,like,r_011,Chole Bhature,u_002,x_444506
+2025-11-21T14:35:23.101414,cook_attempt,r_014,Veg Pizza,u_seed_chef,x_445175
+2025-11-21T14:35:14.374808,like,r_011,Chole Bhature,u_seed_chef,x_44941
+2025-11-21T14:34:58.215325,cook_attempt,r_007,Egg Fried Rice,u_seed_chef,x_45360
+2025-11-21T14:34:54.228017,cook_attempt,r_006,Vada Pav,u_seed_chef,x_455480
+2025-11-21T14:34:40.441003,cook_attempt,r_003,Vegan Pasta,u_001,x_45608
+2025-11-21T14:35:08.552958,view,r_010,Tomato Soup,u_001,x_456460
+2025-11-21T14:35:06.139320,like,r_009,Aloo Paratha,u_001,x_457001
+2025-11-21T14:35:13.041713,view,r_011,Chole Bhature,u_001,x_457374
+2025-11-21T14:35:06.078980,like,r_009,Aloo Paratha,u_001,x_460160
+2025-11-21T14:35:23.167766,cook_attempt,r_014,Veg Pizza,u_002,x_461272
+2025-11-21T14:34:43.638406,like,r_004,Mushroom Soup,u_001,x_463395
+2025-11-21T14:34:49.233023,like,r_005,Chocolate Cake,u_002,x_467723
+2025-11-21T14:35:25.520192,cook_attempt,r_015,Fruit Salad,u_001,x_469087
+2025-11-21T14:35:16.455869,like,r_012,Idli Sambar,u_seed_chef,x_469313
+2025-11-21T14:34:37.640450,like,r_002,Chicken Curry,u_001,x_472194
+2025-11-21T14:35:21.437309,cook_attempt,r_013,Dosa,u_001,x_474168
+2025-11-21T14:34:56.529253,like,r_006,Vada Pav,u_001,x_476334
+2025-11-21T14:35:08.925313,like,r_010,Tomato Soup,u_001,x_476891
+2025-11-21T14:35:20.724518,cook_attempt,r_013,Dosa,u_001,x_478665
+2025-11-21T14:34:51.052215,cook_attempt,r_005,Chocolate Cake,u_002,x_479079
+2025-11-21T14:34:44.001566,cook_attempt,r_004,Mushroom Soup,u_002,x_480125
+2025-11-21T14:35:11.917230,like,r_011,Chole Bhature,u_001,x_480524
+2025-11-21T14:34:51.821448,like,r_006,Vada Pav,u_seed_chef,x_481041
+2025-11-21T14:34:50.513131,cook_attempt,r_005,Chocolate Cake,u_001,x_481503
+2025-11-21T14:34:52.667390,view,r_006,Vada Pav,u_002,x_482988
+2025-11-21T14:35:09.138035,view,r_010,Tomato Soup,u_001,x_483427
+2025-11-21T14:34:47.494371,view,r_004,Mushroom Soup,u_001,x_484875
+2025-11-21T14:35:15.953551,like,r_012,Idli Sambar,u_002,x_486937
+2025-11-21T14:35:12.705259,like,r_011,Chole Bhature,u_seed_chef,x_489356
+2025-11-21T14:34:37.977009,like,r_002,Chicken Curry,u_001,x_491186
+2025-11-21T14:34:58.438914,cook_attempt,r_007,Egg Fried Rice,u_seed_chef,x_494486
+2025-11-21T14:34:45.495340,view,r_004,Mushroom Soup,u_001,x_498167
+2025-11-21T14:34:53.002055,view,r_006,Vada Pav,u_001,x_498631
+2025-11-21T14:35:00.689252,view,r_008,Grilled Sandwich,u_seed_chef,x_500051
+2025-11-21T14:34:31.522862,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_500479
+2025-11-21T14:34:34.634283,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_501358
+2025-11-21T14:35:09.853773,like,r_011,Chole Bhature,u_seed_chef,x_501661
+2025-11-21T14:35:15.043095,like,r_012,Idli Sambar,u_001,x_503127
+2025-11-21T14:34:56.470447,like,r_006,Vada Pav,u_001,x_503594
+2025-11-21T14:34:57.891264,view,r_007,Egg Fried Rice,u_001,x_505211
+2025-11-21T14:34:48.746969,view,r_005,Chocolate Cake,u_002,x_507126
+2025-11-21T14:34:59.861868,cook_attempt,r_008,Grilled Sandwich,u_001,x_507827
+2025-11-21T14:34:44.456102,cook_attempt,r_004,Mushroom Soup,u_001,x_51115
+2025-11-21T14:34:49.155890,view,r_005,Chocolate Cake,u_002,x_511823
+2025-11-21T14:35:24.889822,like,r_015,Fruit Salad,u_001,x_511907
+2025-11-21T14:34:31.356678,like,r_seed_veg_biryani,Vegetable Biryani,u_001,x_513202
+2025-11-21T14:34:47.404277,view,r_004,Mushroom Soup,u_002,x_513685
+2025-11-21T14:34:59.921338,view,r_008,Grilled Sandwich,u_002,x_515717
+2025-11-21T14:35:19.016749,view,r_013,Dosa,u_001,x_518327
+2025-11-21T14:35:10.568414,view,r_011,Chole Bhature,u_002,x_518978
+2025-11-21T14:34:36.362420,like,r_001,Paneer Butter Masala,u_001,x_51932
+2025-11-21T14:35:20.491495,view,r_013,Dosa,u_seed_chef,x_520170
+2025-11-21T14:34:43.473474,view,r_004,Mushroom Soup,u_001,x_520391
+2025-11-21T14:35:19.437428,like,r_013,Dosa,u_seed_chef,x_520475
+2025-11-21T14:35:01.324674,view,r_008,Grilled Sandwich,u_001,x_521009
+2025-11-21T14:35:10.709329,cook_attempt,r_011,Chole Bhature,u_001,x_527102
+2025-11-21T14:34:50.240794,cook_attempt,r_005,Chocolate Cake,u_seed_chef,x_528419
+2025-11-21T14:35:10.057091,like,r_011,Chole Bhature,u_001,x_529589
+2025-11-21T14:35:02.324468,cook_attempt,r_008,Grilled Sandwich,u_seed_chef,x_529975
+2025-11-21T14:34:41.124129,like,r_003,Vegan Pasta,u_001,x_53005
+2025-11-21T14:34:49.990336,view,r_005,Chocolate Cake,u_seed_chef,x_531013
+2025-11-21T14:35:05.603126,view,r_009,Aloo Paratha,u_002,x_531730
+2025-11-21T14:34:31.719493,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_531876
+2025-11-21T14:34:38.278261,view,r_002,Chicken Curry,u_002,x_532335
+2025-11-21T14:34:48.332803,view,r_004,Mushroom Soup,u_001,x_535507
+2025-11-21T14:34:33.952634,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_536135
+2025-11-21T14:34:38.204600,view,r_002,Chicken Curry,u_001,x_537600
+2025-11-21T14:35:21.120695,like,r_013,Dosa,u_001,x_538333
+2025-11-21T14:35:20.641847,view,r_013,Dosa,u_001,x_539953
+2025-11-21T14:35:22.838037,like,r_014,Veg Pizza,u_seed_chef,x_54075
+2025-11-21T14:35:12.216196,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_541856
+2025-11-21T14:34:36.974500,like,r_002,Chicken Curry,u_001,x_544054
+2025-11-21T14:34:39.843939,view,r_003,Vegan Pasta,u_002,x_544292
+2025-11-21T14:34:38.453185,like,r_002,Chicken Curry,u_seed_chef,x_545294
+2025-11-21T14:34:35.417073,view,r_001,Paneer Butter Masala,u_002,x_54753
+2025-11-21T14:35:24.008894,like,r_014,Veg Pizza,u_001,x_550990
+2025-11-21T14:35:17.640734,cook_attempt,r_013,Dosa,u_002,x_551570
+2025-11-21T14:34:48.809291,like,r_005,Chocolate Cake,u_001,x_552323
+2025-11-21T14:35:07.447248,view,r_010,Tomato Soup,u_001,x_55607
+2025-11-21T14:34:33.653228,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_562391
+2025-11-21T14:34:35.476431,like,r_001,Paneer Butter Masala,u_001,x_563351
+2025-11-21T14:35:24.152480,view,r_015,Fruit Salad,u_002,x_564494
+2025-11-21T14:34:33.049200,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_564610
+2025-11-21T14:34:40.792130,like,r_003,Vegan Pasta,u_seed_chef,x_565089
+2025-11-21T14:35:04.092669,cook_attempt,r_008,Grilled Sandwich,u_001,x_566576
+2025-11-21T14:35:23.643450,view,r_014,Veg Pizza,u_001,x_56704
+2025-11-21T14:35:13.810221,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_567055
+2025-11-21T14:34:47.013808,cook_attempt,r_004,Mushroom Soup,u_002,x_568116
+2025-11-21T14:35:08.444407,cook_attempt,r_010,Tomato Soup,u_001,x_568745
+2025-11-21T14:35:00.233347,view,r_008,Grilled Sandwich,u_001,x_569452
+2025-11-21T14:34:40.687462,cook_attempt,r_003,Vegan Pasta,u_001,x_570406
+2025-11-21T14:35:17.390471,cook_attempt,r_013,Dosa,u_002,x_574400
+2025-11-21T14:35:02.007199,like,r_008,Grilled Sandwich,u_001,x_57493
+2025-11-21T14:34:55.014588,cook_attempt,r_006,Vada Pav,u_002,x_575600
+2025-11-21T14:35:05.760038,view,r_009,Aloo Paratha,u_002,x_579370
+2025-11-21T14:34:51.121421,cook_attempt,r_005,Chocolate Cake,u_001,x_584595
+2025-11-21T14:35:08.757631,like,r_010,Tomato Soup,u_002,x_585173
+2025-11-21T14:35:27.063697,like,r_015,Fruit Salad,u_seed_chef,x_585314
+2025-11-21T14:35:11.324077,cook_attempt,r_011,Chole Bhature,u_002,x_588002
+2025-11-21T14:35:11.722546,cook_attempt,r_011,Chole Bhature,u_002,x_588017
+2025-11-21T14:35:11.797912,view,r_011,Chole Bhature,u_001,x_588867
+2025-11-21T14:35:18.864109,cook_attempt,r_013,Dosa,u_002,x_591988
+2025-11-21T14:34:42.157164,view,r_003,Vegan Pasta,u_002,x_591989
+2025-11-21T14:35:22.407821,like,r_014,Veg Pizza,u_001,x_592317
+2025-11-21T14:34:56.811965,view,r_006,Vada Pav,u_001,x_594182
+2025-11-21T14:35:21.497248,cook_attempt,r_013,Dosa,u_seed_chef,x_594513
+2025-11-21T14:35:03.211029,cook_attempt,r_008,Grilled Sandwich,u_seed_chef,x_596183
+2025-11-21T14:35:07.204660,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_597379
+2025-11-21T14:35:18.241437,view,r_013,Dosa,u_001,x_599059
+2025-11-21T14:35:18.767038,cook_attempt,r_013,Dosa,u_seed_chef,x_59948
+2025-11-21T14:34:33.437667,like,r_seed_veg_biryani,Vegetable Biryani,u_001,x_599525
+2025-11-21T14:35:15.633180,view,r_012,Idli Sambar,u_001,x_602677
+2025-11-21T14:34:43.361589,like,r_004,Mushroom Soup,u_seed_chef,x_604314
+2025-11-21T14:35:22.997666,cook_attempt,r_014,Veg Pizza,u_001,x_607389
+2025-11-21T14:35:19.482187,like,r_013,Dosa,u_001,x_609150
+2025-11-21T14:34:55.241542,like,r_006,Vada Pav,u_001,x_609243
+2025-11-21T14:35:13.135034,cook_attempt,r_011,Chole Bhature,u_001,x_609850
+2025-11-21T14:34:51.293750,view,r_005,Chocolate Cake,u_002,x_610370
+2025-11-21T14:34:35.205811,view,r_001,Paneer Butter Masala,u_002,x_611304
+2025-11-21T14:34:55.891008,cook_attempt,r_006,Vada Pav,u_001,x_611412
+2025-11-21T14:35:00.167742,cook_attempt,r_008,Grilled Sandwich,u_001,x_613548
+2025-11-21T14:34:49.649132,like,r_005,Chocolate Cake,u_002,x_616540
+2025-11-21T14:34:52.193336,view,r_006,Vada Pav,u_001,x_618756
+2025-11-21T14:35:01.118352,cook_attempt,r_008,Grilled Sandwich,u_002,x_620188
+2025-11-21T14:34:33.916964,like,r_seed_veg_biryani,Vegetable Biryani,u_001,x_621216
+2025-11-21T14:34:59.610621,cook_attempt,r_008,Grilled Sandwich,u_001,x_623254
+2025-11-21T14:35:11.259101,view,r_011,Chole Bhature,u_seed_chef,x_624364
+2025-11-21T14:34:44.839596,like,r_004,Mushroom Soup,u_002,x_625456
+2025-11-21T14:35:03.293010,like,r_008,Grilled Sandwich,u_001,x_626063
+2025-11-21T14:35:06.920116,like,r_010,Tomato Soup,u_002,x_626421
+2025-11-21T14:34:35.890029,like,r_001,Paneer Butter Masala,u_002,x_629213
+2025-11-21T14:35:21.742633,view,r_013,Dosa,u_002,x_629699
+2025-11-21T14:35:17.514877,view,r_013,Dosa,u_002,x_632519
+2025-11-21T14:34:59.695429,view,r_008,Grilled Sandwich,u_002,x_633479
+2025-11-21T14:35:19.936151,cook_attempt,r_013,Dosa,u_001,x_635106
+2025-11-21T14:35:08.840155,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_635672
+2025-11-21T14:35:21.564409,cook_attempt,r_013,Dosa,u_002,x_63745
+2025-11-21T14:34:51.455792,cook_attempt,r_006,Vada Pav,u_001,x_637792
+2025-11-21T14:34:56.052678,cook_attempt,r_006,Vada Pav,u_001,x_639273
+2025-11-21T14:35:01.017663,cook_attempt,r_008,Grilled Sandwich,u_001,x_639436
+2025-11-21T14:34:34.057935,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_64156
+2025-11-21T14:35:26.669478,like,r_015,Fruit Salad,u_seed_chef,x_643187
+2025-11-21T14:35:19.879360,like,r_013,Dosa,u_002,x_644306
+2025-11-21T14:35:02.578774,like,r_008,Grilled Sandwich,u_001,x_6444
+2025-11-21T14:34:35.612927,like,r_001,Paneer Butter Masala,u_seed_chef,x_644919
+2025-11-21T14:35:23.360135,view,r_014,Veg Pizza,u_seed_chef,x_646120
+2025-11-21T14:35:23.044005,view,r_014,Veg Pizza,u_seed_chef,x_650072
+2025-11-21T14:34:31.410572,view,r_seed_veg_biryani,Vegetable Biryani,u_001,x_654187
+2025-11-21T14:34:47.813241,view,r_004,Mushroom Soup,u_002,x_654243
+2025-11-21T14:34:38.733199,view,r_002,Chicken Curry,u_seed_chef,x_654653
+2025-11-21T14:34:32.410661,like,r_seed_veg_biryani,Vegetable Biryani,u_002,x_657407
+2025-11-21T14:35:26.827613,view,r_015,Fruit Salad,u_seed_chef,x_659214
+2025-11-21T14:35:14.902710,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_660975
+2025-11-21T14:35:18.439981,view,r_013,Dosa,u_seed_chef,x_663024
+2025-11-21T14:35:05.687937,like,r_009,Aloo Paratha,u_002,x_663045
+2025-11-21T14:34:52.257844,cook_attempt,r_006,Vada Pav,u_001,x_663310
+2025-11-21T14:34:43.059224,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_663781
+2025-11-21T14:35:08.283205,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_665428
+2025-11-21T14:34:31.592081,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_665952
+2025-11-21T14:34:36.157812,like,r_001,Paneer Butter Masala,u_002,x_666956
+2025-11-21T14:34:33.801869,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_667097
+2025-11-21T14:35:01.452565,view,r_008,Grilled Sandwich,u_001,x_667285
+2025-11-21T14:34:42.573938,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_667817
+2025-11-21T14:35:21.962015,view,r_013,Dosa,u_seed_chef,x_669310
+2025-11-21T14:35:01.603417,like,r_008,Grilled Sandwich,u_seed_chef,x_670118
+2025-11-21T14:34:47.336488,cook_attempt,r_004,Mushroom Soup,u_001,x_672845
+2025-11-21T14:35:16.106800,like,r_012,Idli Sambar,u_001,x_675818
+2025-11-21T14:34:52.498675,like,r_006,Vada Pav,u_001,x_676362
+2025-11-21T14:34:33.168921,view,r_seed_veg_biryani,Vegetable Biryani,u_001,x_67659
+2025-11-21T14:34:39.336282,cook_attempt,r_003,Vegan Pasta,u_002,x_678965
+2025-11-21T14:34:36.297137,cook_attempt,r_001,Paneer Butter Masala,u_seed_chef,x_679141
+2025-11-21T14:35:16.522856,cook_attempt,r_012,Idli Sambar,u_002,x_683338
+2025-11-21T14:34:32.279537,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_684049
+2025-11-21T14:34:32.164804,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_002,x_686405
+2025-11-21T14:34:38.889441,view,r_002,Chicken Curry,u_002,x_688477
+2025-11-21T14:34:32.046664,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_690882
+2025-11-21T14:34:37.405330,cook_attempt,r_002,Chicken Curry,u_002,x_691720
+2025-11-21T14:34:53.336144,view,r_006,Vada Pav,u_002,x_692009
+2025-11-21T14:34:46.088872,cook_attempt,r_004,Mushroom Soup,u_001,x_692290
+2025-11-21T14:34:45.248292,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_692688
+2025-11-21T14:35:10.362703,view,r_011,Chole Bhature,u_001,x_694272
+2025-11-21T14:35:10.768997,cook_attempt,r_011,Chole Bhature,u_001,x_69583
+2025-11-21T14:34:59.783248,cook_attempt,r_008,Grilled Sandwich,u_seed_chef,x_697487
+2025-11-21T14:34:49.019407,view,r_005,Chocolate Cake,u_001,x_697734
+2025-11-21T14:34:32.237297,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_697874
+2025-11-21T14:34:45.164720,cook_attempt,r_004,Mushroom Soup,u_001,x_698329
+2025-11-21T14:34:51.912166,view,r_006,Vada Pav,u_seed_chef,x_700244
+2025-11-21T14:34:46.252507,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_703240
+2025-11-21T14:35:08.359197,like,r_010,Tomato Soup,u_002,x_703860
+2025-11-21T14:34:39.241958,cook_attempt,r_003,Vegan Pasta,u_001,x_705907
+2025-11-21T14:35:13.203159,like,r_011,Chole Bhature,u_seed_chef,x_706107
+2025-11-21T14:35:16.306744,like,r_012,Idli Sambar,u_002,x_707275
+2025-11-21T14:34:36.237650,cook_attempt,r_001,Paneer Butter Masala,u_seed_chef,x_707467
+2025-11-21T14:34:53.928212,view,r_006,Vada Pav,u_002,x_709590
+2025-11-21T14:35:01.930388,like,r_008,Grilled Sandwich,u_001,x_715197
+2025-11-21T14:34:46.748705,view,r_004,Mushroom Soup,u_001,x_715440
+2025-11-21T14:34:33.472159,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_716198
+2025-11-21T14:35:13.369485,like,r_011,Chole Bhature,u_002,x_718368
+2025-11-21T14:34:50.346285,view,r_005,Chocolate Cake,u_002,x_721706
+2025-11-21T14:34:49.387491,view,r_005,Chocolate Cake,u_seed_chef,x_722971
+2025-11-21T14:34:55.607794,like,r_006,Vada Pav,u_001,x_723843
+2025-11-21T14:35:21.243660,like,r_013,Dosa,u_001,x_724472
+2025-11-21T14:34:33.358800,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_724793
+2025-11-21T14:34:41.621583,cook_attempt,r_003,Vegan Pasta,u_seed_chef,x_725642
+2025-11-21T14:34:59.172837,like,r_008,Grilled Sandwich,u_001,x_725780
+2025-11-21T14:35:16.356755,view,r_012,Idli Sambar,u_001,x_727390
+2025-11-21T14:34:33.601390,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_002,x_727402
+2025-11-21T14:35:20.568849,cook_attempt,r_013,Dosa,u_seed_chef,x_727607
+2025-11-21T14:34:36.609865,view,r_002,Chicken Curry,u_seed_chef,x_728687
+2025-11-21T14:35:13.597281,like,r_011,Chole Bhature,u_001,x_730715
+2025-11-21T14:35:20.190329,like,r_013,Dosa,u_002,x_730957
+2025-11-21T14:34:54.280236,cook_attempt,r_006,Vada Pav,u_002,x_731436
+2025-11-21T14:34:33.756596,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_732318
+2025-11-21T14:34:35.677808,view,r_001,Paneer Butter Masala,u_seed_chef,x_734265
+2025-11-21T14:34:31.958993,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_735289
+2025-11-21T14:34:39.938109,cook_attempt,r_003,Vegan Pasta,u_002,x_735370
+2025-11-21T14:34:48.499822,like,r_004,Mushroom Soup,u_002,x_737446
+2025-11-21T14:35:14.656337,view,r_011,Chole Bhature,u_001,x_738279
+2025-11-21T14:35:01.771801,cook_attempt,r_008,Grilled Sandwich,u_002,x_739137
+2025-11-21T14:34:37.502550,like,r_002,Chicken Curry,u_seed_chef,x_739638
+2025-11-21T14:35:22.133677,like,r_013,Dosa,u_002,x_740543
+2025-11-21T14:35:11.043867,view,r_011,Chole Bhature,u_seed_chef,x_741048
+2025-11-21T14:34:34.747752,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_74591
+2025-11-21T14:35:11.859054,like,r_011,Chole Bhature,u_002,x_747957
+2025-11-21T14:35:16.245184,view,r_012,Idli Sambar,u_seed_chef,x_748950
+2025-11-21T14:35:18.037380,view,r_013,Dosa,u_001,x_749039
+2025-11-21T14:35:23.884243,like,r_014,Veg Pizza,u_001,x_749627
+2025-11-21T14:35:02.414226,view,r_008,Grilled Sandwich,u_002,x_74967
+2025-11-21T14:35:05.313639,like,r_009,Aloo Paratha,u_001,x_750287
+2025-11-21T14:35:03.607398,like,r_008,Grilled Sandwich,u_001,x_753784
+2025-11-21T14:35:20.805402,like,r_013,Dosa,u_001,x_755858
+2025-11-21T14:34:31.802830,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_001,x_755985
+2025-11-21T14:35:17.092435,view,r_013,Dosa,u_seed_chef,x_758698
+2025-11-21T14:34:45.116968,cook_attempt,r_004,Mushroom Soup,u_002,x_763596
+2025-11-21T14:35:06.234065,like,r_009,Aloo Paratha,u_seed_chef,x_763995
+2025-11-21T14:35:19.594855,view,r_013,Dosa,u_seed_chef,x_765109
+2025-11-21T14:35:02.984355,like,r_008,Grilled Sandwich,u_seed_chef,x_76525
+2025-11-21T14:35:26.378014,like,r_015,Fruit Salad,u_002,x_768076
+2025-11-21T14:35:03.931661,view,r_008,Grilled Sandwich,u_002,x_76847
+2025-11-21T14:34:55.557640,like,r_006,Vada Pav,u_002,x_772227
+2025-11-21T14:34:41.041557,cook_attempt,r_003,Vegan Pasta,u_002,x_773309
+2025-11-21T14:34:52.890205,cook_attempt,r_006,Vada Pav,u_001,x_77377
+2025-11-21T14:35:24.083600,cook_attempt,r_015,Fruit Salad,u_002,x_776353
+2025-11-21T14:35:04.485021,view,r_008,Grilled Sandwich,u_seed_chef,x_776627
+2025-11-21T14:34:39.717881,like,r_003,Vegan Pasta,u_002,x_776989
+2025-11-21T14:34:33.232801,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_777007
+2025-11-21T14:35:05.094656,like,r_008,Grilled Sandwich,u_001,x_777195
+2025-11-21T14:34:52.803089,like,r_006,Vada Pav,u_002,x_777564
+2025-11-21T14:35:24.278274,view,r_015,Fruit Salad,u_seed_chef,x_777577
+2025-11-21T14:35:09.641640,view,r_011,Chole Bhature,u_seed_chef,x_778275
+2025-11-21T14:34:47.569759,cook_attempt,r_004,Mushroom Soup,u_001,x_779849
+2025-11-21T14:34:58.512813,view,r_007,Egg Fried Rice,u_001,x_780258
+2025-11-21T14:34:34.805267,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_78099
+2025-11-21T14:34:49.471453,like,r_005,Chocolate Cake,u_001,x_782905
+2025-11-21T14:34:49.890152,cook_attempt,r_005,Chocolate Cake,u_seed_chef,x_784415
+2025-11-21T14:34:46.479719,cook_attempt,r_004,Mushroom Soup,u_002,x_784528
+2025-11-21T14:35:05.399028,view,r_009,Aloo Paratha,u_seed_chef,x_785567
+2025-11-21T14:34:44.772568,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_78592
+2025-11-21T14:34:45.011499,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_78618
+2025-11-21T14:35:23.723395,cook_attempt,r_014,Veg Pizza,u_001,x_786831
+2025-11-21T14:35:08.646642,like,r_010,Tomato Soup,u_001,x_787287
+2025-11-21T14:34:33.855036,view,r_seed_veg_biryani,Vegetable Biryani,u_001,x_787312
+2025-11-21T14:35:00.846226,cook_attempt,r_008,Grilled Sandwich,u_002,x_787501
+2025-11-21T14:35:18.355315,like,r_013,Dosa,u_001,x_788878
+2025-11-21T14:35:18.599038,cook_attempt,r_013,Dosa,u_002,x_789435
+2025-11-21T14:35:10.523004,view,r_011,Chole Bhature,u_002,x_793232
+2025-11-21T14:34:34.291793,view,r_seed_veg_biryani,Vegetable Biryani,u_001,x_79407
+2025-11-21T14:35:09.582010,view,r_011,Chole Bhature,u_001,x_795555
+2025-11-21T14:35:08.206408,view,r_010,Tomato Soup,u_001,x_796475
+2025-11-21T14:34:47.973109,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_797203
+2025-11-21T14:34:39.404240,view,r_003,Vegan Pasta,u_002,x_797719
+2025-11-21T14:35:21.396998,view,r_013,Dosa,u_001,x_799958
+2025-11-21T14:35:11.658476,cook_attempt,r_011,Chole Bhature,u_002,x_801793
+2025-11-21T14:35:11.607574,view,r_011,Chole Bhature,u_001,x_802039
+2025-11-21T14:35:28.169803,cook_attempt,r_015,Fruit Salad,u_001,x_803313
+2025-11-21T14:34:41.769607,like,r_003,Vegan Pasta,u_001,x_80453
+2025-11-21T14:34:31.914702,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_001,x_806125
+2025-11-21T14:34:38.368839,view,r_002,Chicken Curry,u_seed_chef,x_813241
+2025-11-21T14:35:22.043181,cook_attempt,r_013,Dosa,u_001,x_81629
+2025-11-21T14:34:36.889213,like,r_002,Chicken Curry,u_001,x_81660
+2025-11-21T14:34:47.264642,like,r_004,Mushroom Soup,u_002,x_817214
+2025-11-21T14:35:11.974297,view,r_011,Chole Bhature,u_seed_chef,x_818694
+2025-11-21T14:34:41.285598,like,r_003,Vegan Pasta,u_seed_chef,x_821995
+2025-11-21T14:34:54.029046,view,r_006,Vada Pav,u_002,x_822376
+2025-11-21T14:35:06.442816,view,r_009,Aloo Paratha,u_001,x_824240
+2025-11-21T14:35:03.133196,view,r_008,Grilled Sandwich,u_002,x_824767
+2025-11-21T14:35:17.722003,like,r_013,Dosa,u_001,x_82609
+2025-11-21T14:34:32.356695,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_002,x_826727
+2025-11-21T14:35:03.373143,like,r_008,Grilled Sandwich,u_seed_chef,x_827604
+2025-11-21T14:34:38.976963,like,r_002,Chicken Curry,u_002,x_831318
+2025-11-21T14:35:22.494333,like,r_014,Veg Pizza,u_001,x_831370
+2025-11-21T14:35:15.680641,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_831799
+2025-11-21T14:35:03.446692,view,r_008,Grilled Sandwich,u_seed_chef,x_831984
+2025-11-21T14:35:10.127091,cook_attempt,r_011,Chole Bhature,u_002,x_834585
+2025-11-21T14:34:52.334517,like,r_006,Vada Pav,u_seed_chef,x_835387
+2025-11-21T14:34:52.580031,like,r_006,Vada Pav,u_002,x_835783
+2025-11-21T14:35:24.972855,view,r_015,Fruit Salad,u_001,x_837018
+2025-11-21T14:34:35.277524,cook_attempt,r_001,Paneer Butter Masala,u_002,x_837194
+2025-11-21T14:35:25.691114,view,r_015,Fruit Salad,u_seed_chef,x_83750
+2025-11-21T14:34:47.738743,view,r_004,Mushroom Soup,u_001,x_839837
+2025-11-21T14:34:36.049665,like,r_001,Paneer Butter Masala,u_002,x_841648
+2025-11-21T14:34:37.848077,like,r_002,Chicken Curry,u_seed_chef,x_841761
+2025-11-21T14:34:45.420243,cook_attempt,r_004,Mushroom Soup,u_001,x_842385
+2025-11-21T14:34:32.878491,like,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_842940
+2025-11-21T14:35:02.888501,like,r_008,Grilled Sandwich,u_001,x_843487
+2025-11-21T14:34:36.118461,view,r_001,Paneer Butter Masala,u_001,x_847908
+2025-11-21T14:35:21.178060,like,r_013,Dosa,u_001,x_848529
+2025-11-21T14:34:37.353895,cook_attempt,r_002,Chicken Curry,u_001,x_84857
+2025-11-21T14:34:42.656261,view,r_004,Mushroom Soup,u_002,x_849495
+2025-11-21T14:34:34.207342,like,r_seed_veg_biryani,Vegetable Biryani,u_002,x_850908
+2025-11-21T14:35:21.678761,like,r_013,Dosa,u_001,x_852966
+2025-11-21T14:34:36.531416,like,r_002,Chicken Curry,u_002,x_853878
+2025-11-21T14:35:27.764927,like,r_015,Fruit Salad,u_seed_chef,x_855423
+2025-11-21T14:34:57.678856,view,r_007,Egg Fried Rice,u_001,x_857094
+2025-11-21T14:34:37.042300,like,r_002,Chicken Curry,u_002,x_859592
+2025-11-21T14:34:47.889121,view,r_004,Mushroom Soup,u_seed_chef,x_861547
+2025-11-21T14:34:43.698747,view,r_004,Mushroom Soup,u_002,x_863239
+2025-11-21T14:35:03.524620,view,r_008,Grilled Sandwich,u_001,x_863828
+2025-11-21T14:35:01.522347,view,r_008,Grilled Sandwich,u_001,x_865396
+2025-11-21T14:34:39.768771,like,r_003,Vegan Pasta,u_seed_chef,x_865784
+2025-11-21T14:34:58.312768,like,r_007,Egg Fried Rice,u_001,x_867595
+2025-11-21T14:34:44.309062,cook_attempt,r_004,Mushroom Soup,u_002,x_868450
+2025-11-21T14:34:54.176866,cook_attempt,r_006,Vada Pav,u_002,x_869077
+2025-11-21T14:35:03.849380,cook_attempt,r_008,Grilled Sandwich,u_002,x_870667
+2025-11-21T14:35:24.203494,view,r_015,Fruit Salad,u_seed_chef,x_871184
+2025-11-21T14:35:23.240186,cook_attempt,r_014,Veg Pizza,u_001,x_871528
+2025-11-21T14:35:06.278278,like,r_009,Aloo Paratha,u_001,x_872987
+2025-11-21T14:34:51.998468,cook_attempt,r_006,Vada Pav,u_002,x_873136
+2025-11-21T14:34:57.288467,like,r_007,Egg Fried Rice,u_002,x_874730
+2025-11-21T14:34:43.928899,like,r_004,Mushroom Soup,u_001,x_875831
+2025-11-21T14:34:53.234927,view,r_006,Vada Pav,u_seed_chef,x_875981
+2025-11-21T14:34:43.588517,view,r_004,Mushroom Soup,u_001,x_875987
+2025-11-21T14:35:00.338213,cook_attempt,r_008,Grilled Sandwich,u_001,x_87750
+2025-11-21T14:34:59.250619,view,r_008,Grilled Sandwich,u_seed_chef,x_878125
+2025-11-21T14:34:40.557649,like,r_003,Vegan Pasta,u_seed_chef,x_881126
+2025-11-21T14:35:06.796777,like,r_009,Aloo Paratha,u_002,x_882520
+2025-11-21T14:34:46.323636,view,r_004,Mushroom Soup,u_seed_chef,x_883207
+2025-11-21T14:35:00.936678,view,r_008,Grilled Sandwich,u_001,x_885385
+2025-11-21T14:35:15.574473,view,r_012,Idli Sambar,u_seed_chef,x_887703
+2025-11-21T14:34:32.995528,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_887804
+2025-11-21T14:34:39.198541,view,r_003,Vegan Pasta,u_seed_chef,x_888777
+2025-11-21T14:35:20.334287,cook_attempt,r_013,Dosa,u_seed_chef,x_892016
+2025-11-21T14:34:50.566276,cook_attempt,r_005,Chocolate Cake,u_001,x_896637
+2025-11-21T14:34:51.366999,like,r_005,Chocolate Cake,u_001,x_89677
+2025-11-21T14:35:27.376687,view,r_015,Fruit Salad,u_002,x_897045
+2025-11-21T14:34:43.293020,cook_attempt,r_004,Mushroom Soup,u_001,x_897738
+2025-11-21T14:35:02.203107,view,r_008,Grilled Sandwich,u_002,x_897931
+2025-11-21T14:35:01.180757,cook_attempt,r_008,Grilled Sandwich,u_seed_chef,x_899130
+2025-11-21T14:35:09.079100,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_900260
+2025-11-21T14:35:15.356814,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_902879
+2025-11-21T14:35:09.003967,like,r_010,Tomato Soup,u_seed_chef,x_904241
+2025-11-21T14:35:10.943935,cook_attempt,r_011,Chole Bhature,u_002,x_904682
+2025-11-21T14:35:15.760794,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_907382
+2025-11-21T14:35:22.751252,view,r_014,Veg Pizza,u_seed_chef,x_907443
+2025-11-21T14:35:11.481595,like,r_011,Chole Bhature,u_001,x_909172
+2025-11-21T14:35:02.157246,view,r_008,Grilled Sandwich,u_001,x_909598
+2025-11-21T14:35:25.460495,cook_attempt,r_015,Fruit Salad,u_seed_chef,x_910893
+2025-11-21T14:34:32.123355,view,r_seed_veg_biryani,Vegetable Biryani,u_seed_chef,x_911290
+2025-11-21T14:35:04.564160,cook_attempt,r_008,Grilled Sandwich,u_002,x_913051
+2025-11-21T14:35:17.163670,view,r_013,Dosa,u_seed_chef,x_913221
+2025-11-21T14:35:14.092634,cook_attempt,r_011,Chole Bhature,u_001,x_913974
+2025-11-21T14:34:34.594428,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_914277
+2025-11-21T14:35:12.920699,view,r_011,Chole Bhature,u_002,x_915796
+2025-11-21T14:35:27.149155,view,r_015,Fruit Salad,u_001,x_916058
+2025-11-21T14:34:54.446446,cook_attempt,r_006,Vada Pav,u_001,x_917210
+2025-11-21T14:34:36.756986,view,r_002,Chicken Curry,u_001,x_92052
+2025-11-21T14:35:06.012843,view,r_009,Aloo Paratha,u_seed_chef,x_923440
+2025-11-21T14:35:02.482997,cook_attempt,r_008,Grilled Sandwich,u_002,x_923499
+2025-11-21T14:34:46.024870,like,r_004,Mushroom Soup,u_001,x_923869
+2025-11-21T14:34:32.571104,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_924902
+2025-11-21T14:34:37.304034,view,r_002,Chicken Curry,u_001,x_925884
+2025-11-21T14:34:44.207704,like,r_004,Mushroom Soup,u_002,x_926744
+2025-11-21T14:34:49.756905,cook_attempt,r_005,Chocolate Cake,u_seed_chef,x_928255
+2025-11-21T14:34:53.068354,cook_attempt,r_006,Vada Pav,u_seed_chef,x_929615
+2025-11-21T14:34:48.659902,like,r_004,Mushroom Soup,u_001,x_930610
+2025-11-21T14:34:40.094948,view,r_003,Vegan Pasta,u_001,x_930937
+2025-11-21T14:34:53.147941,like,r_006,Vada Pav,u_002,x_932214
+2025-11-21T14:34:57.950398,view,r_007,Egg Fried Rice,u_seed_chef,x_93328
+2025-11-21T14:34:41.454527,like,r_003,Vegan Pasta,u_001,x_933643
+2025-11-21T14:34:31.474588,like,r_seed_veg_biryani,Vegetable Biryani,u_002,x_934195
+2025-11-21T14:35:27.612200,cook_attempt,r_015,Fruit Salad,u_002,x_934764
+2025-11-21T14:34:57.738610,cook_attempt,r_007,Egg Fried Rice,u_002,x_935850
+2025-11-21T14:34:44.524665,cook_attempt,r_004,Mushroom Soup,u_002,x_937573
+2025-11-21T14:35:13.518633,cook_attempt,r_011,Chole Bhature,u_001,x_937931
+2025-11-21T14:35:15.303369,cook_attempt,r_012,Idli Sambar,u_seed_chef,x_938147
+2025-11-21T14:34:57.047572,like,r_007,Egg Fried Rice,u_001,x_939159
+2025-11-21T14:35:23.484397,like,r_014,Veg Pizza,u_seed_chef,x_941401
+2025-11-21T14:34:49.095955,view,r_005,Chocolate Cake,u_seed_chef,x_942924
+2025-11-21T14:35:05.162461,cook_attempt,r_009,Aloo Paratha,u_002,x_944355
+2025-11-21T14:35:08.514796,cook_attempt,r_010,Tomato Soup,u_002,x_946293
+2025-11-21T14:34:59.007979,view,r_007,Egg Fried Rice,u_seed_chef,x_946349
+2025-11-21T14:34:51.758096,cook_attempt,r_006,Vada Pav,u_002,x_948151
+2025-11-21T14:34:54.374348,like,r_006,Vada Pav,u_002,x_948490
+2025-11-21T14:35:05.355430,like,r_009,Aloo Paratha,u_002,x_950966
+2025-11-21T14:35:12.054770,cook_attempt,r_011,Chole Bhature,u_seed_chef,x_954911
+2025-11-21T14:35:25.253885,like,r_015,Fruit Salad,u_002,x_955272
+2025-11-21T14:35:04.007511,like,r_008,Grilled Sandwich,u_002,x_957232
+2025-11-21T14:34:42.737479,cook_attempt,r_004,Mushroom Soup,u_001,x_959165
+2025-11-21T14:35:09.205195,cook_attempt,r_010,Tomato Soup,u_seed_chef,x_960214
+2025-11-21T14:34:49.304696,view,r_005,Chocolate Cake,u_001,x_960319
+2025-11-21T14:35:12.762611,view,r_011,Chole Bhature,u_002,x_960606
+2025-11-21T14:35:26.313339,view,r_015,Fruit Salad,u_seed_chef,x_960608
+2025-11-21T14:35:19.329171,view,r_013,Dosa,u_001,x_961398
+2025-11-21T14:34:37.570826,cook_attempt,r_002,Chicken Curry,u_002,x_9614
+2025-11-21T14:34:40.914068,like,r_003,Vegan Pasta,u_seed_chef,x_963539
+2025-11-21T14:34:56.642502,like,r_006,Vada Pav,u_001,x_963765
+2025-11-21T14:35:11.397943,like,r_011,Chole Bhature,u_001,x_96793
+2025-11-21T14:34:56.135512,like,r_006,Vada Pav,u_002,x_967972
+2025-11-21T14:35:12.128447,view,r_011,Chole Bhature,u_002,x_969670
+2025-11-21T14:34:39.134111,view,r_003,Vegan Pasta,u_001,x_970519
+2025-11-21T14:34:56.350937,cook_attempt,r_006,Vada Pav,u_002,x_971376
+2025-11-21T14:35:26.892431,like,r_015,Fruit Salad,u_seed_chef,x_972451
+2025-11-21T14:35:12.527573,cook_attempt,r_011,Chole Bhature,u_001,x_973211
+2025-11-21T14:34:48.120905,view,r_004,Mushroom Soup,u_001,x_974762
+2025-11-21T14:35:07.006613,cook_attempt,r_010,Tomato Soup,u_001,x_977041
+2025-11-21T14:34:31.650306,view,r_seed_veg_biryani,Vegetable Biryani,u_002,x_979933
+2025-11-21T14:34:42.014640,cook_attempt,r_003,Vegan Pasta,u_002,x_98041
+2025-11-21T14:35:19.174963,like,r_013,Dosa,u_seed_chef,x_9830
+2025-11-21T14:34:59.092808,like,r_008,Grilled Sandwich,u_001,x_986202
+2025-11-21T14:34:58.682323,cook_attempt,r_007,Egg Fried Rice,u_002,x_986538
+2025-11-21T14:35:07.158905,cook_attempt,r_010,Tomato Soup,u_001,x_986554
+2025-11-21T14:35:16.607092,like,r_012,Idli Sambar,u_seed_chef,x_987870
+2025-11-21T14:34:35.540966,cook_attempt,r_001,Paneer Butter Masala,u_001,x_988148
+2025-11-21T14:35:02.076543,like,r_008,Grilled Sandwich,u_002,x_990884
+2025-11-21T14:34:39.567520,view,r_003,Vegan Pasta,u_001,x_992025
+2025-11-21T14:35:11.541894,view,r_011,Chole Bhature,u_001,x_99391
+2025-11-21T14:35:12.369945,like,r_011,Chole Bhature,u_001,x_994072
+2025-11-21T14:34:38.123078,cook_attempt,r_002,Chicken Curry,u_002,x_996588
+2025-11-21T14:34:46.923221,cook_attempt,r_004,Mushroom Soup,u_seed_chef,x_997626
+2025-11-21T14:34:33.519174,cook_attempt,r_seed_veg_biryani,Vegetable Biryani,u_002,x_998372
+2025-11-21T14:34:37.237171,like,r_002,Chicken Curry,u_001,x_998688

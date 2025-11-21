@@ -1,0 +1,17 @@
+recipe_id,title,description,difficulty,prep_time,cook_time,servings,created_by,created_at,tags
+r_001,Paneer Butter Masala,Synthetic recipe for Paneer Butter Masala.,medium,16,32,5,u_001,2025-11-21T14:34:29.914574,
+r_002,Chicken Curry,Synthetic recipe for Chicken Curry.,easy,16,22,4,u_001,2025-11-21T14:34:30.016968,
+r_003,Vegan Pasta,Synthetic recipe for Vegan Pasta.,hard,19,24,5,u_001,2025-11-21T14:34:30.100350,
+r_004,Mushroom Soup,Synthetic recipe for Mushroom Soup.,easy,9,33,3,u_001,2025-11-21T14:34:30.180912,
+r_005,Chocolate Cake,Synthetic recipe for Chocolate Cake.,easy,8,19,1,u_001,2025-11-21T14:34:30.258027,
+r_006,Vada Pav,Synthetic recipe for Vada Pav.,hard,5,33,6,u_001,2025-11-21T14:34:30.337744,
+r_007,Egg Fried Rice,Synthetic recipe for Egg Fried Rice.,medium,6,38,2,u_001,2025-11-21T14:34:30.417132,
+r_008,Grilled Sandwich,Synthetic recipe for Grilled Sandwich.,hard,30,38,1,u_001,2025-11-21T14:34:30.482335,
+r_009,Aloo Paratha,Synthetic recipe for Aloo Paratha.,hard,25,27,1,u_001,2025-11-21T14:34:30.579467,
+r_010,Tomato Soup,Synthetic recipe for Tomato Soup.,hard,5,33,2,u_001,2025-11-21T14:34:30.637053,
+r_011,Chole Bhature,Synthetic recipe for Chole Bhature.,medium,11,33,1,u_001,2025-11-21T14:34:30.692042,
+r_012,Idli Sambar,Synthetic recipe for Idli Sambar.,hard,15,35,6,u_001,2025-11-21T14:34:30.767917,
+r_013,Dosa,Synthetic recipe for Dosa.,easy,10,38,3,u_001,2025-11-21T14:34:30.845503,
+r_014,Veg Pizza,Synthetic recipe for Veg Pizza.,easy,12,10,4,u_001,2025-11-21T14:34:30.993625,
+r_015,Fruit Salad,Synthetic recipe for Fruit Salad.,hard,27,5,2,u_001,2025-11-21T14:34:31.048886,
+r_seed_veg_biryani,Vegetable Biryani,"Aromatic vegetable biryani made with layered basmati rice, spices, and vegetable gravy cooked on dum.",medium,20,45,4,u_seed_chef,2025-11-21T14:34:28.984205,indian|vegetarian|biryani|rice|main-course
