@@ -41,7 +41,7 @@ for _, r in df_recipes.iterrows():
         pt = float(r.get("prep_time"))
         if pt < 0:
             errs.append("prep_time negative")
-    except:
+    except (TypeError, ValueError):
         errs.append("prep_time missing or not numeric")
 
    
@@ -49,7 +49,7 @@ for _, r in df_recipes.iterrows():
         ct = float(r.get("cook_time"))
         if ct < 0:
             errs.append("cook_time negative")
-    except:
+    except (TypeError, ValueError):
         errs.append("cook_time missing or not numeric")
 
     
@@ -57,7 +57,7 @@ for _, r in df_recipes.iterrows():
         sv = int(r.get("servings"))
         if sv <= 0:
             errs.append("servings must be > 0")
-    except:
+    except (TypeError, ValueError):
         errs.append("servings missing or not integer")
 
     
